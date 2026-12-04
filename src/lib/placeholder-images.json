@@ -1,0 +1,46 @@
+{
+  "placeholderImages": [
+    {
+      "id": "feature-chat",
+      "description": "Farmer seeking advice by phone in a field",
+      "imageUrl": "/images/module-chat.webp",
+      "imageHint": "Farmer seeking advice by phone in a field"
+    },
+    {
+      "id": "feature-pest",
+      "description": "Farmer photographing a spotted tomato leaf",
+      "imageUrl": "/images/module-pest.webp",
+      "imageHint": "Farmer photographing a spotted tomato leaf"
+    },
+    {
+      "id": "feature-soil",
+      "description": "Hands examining a farm soil sample",
+      "imageUrl": "/images/module-soil.webp",
+      "imageHint": "Hands examining a farm soil sample"
+    },
+    {
+      "id": "feature-weather",
+      "description": "Farm weather station overlooking crop rows",
+      "imageUrl": "/images/module-weather.webp",
+      "imageHint": "Farm weather station overlooking crop rows"
+    },
+    {
+      "id": "feature-business",
+      "description": "Farmer reviewing a ledger and calculation",
+      "imageUrl": "/images/module-business.webp",
+      "imageHint": "Farmer reviewing a ledger and calculation"
+    },
+    {
+      "id": "feature-market",
+      "description": "Farmer and buyer weighing produce at a mandi",
+      "imageUrl": "/images/module-market.webp",
+      "imageHint": "Farmer and buyer weighing produce at a mandi"
+    },
+    {
+      "id": "pest-upload-placeholder",
+      "description": "Farmer photographing a spotted tomato leaf",
+      "imageUrl": "/images/module-pest.webp",
+      "imageHint": "Farmer photographing a spotted tomato leaf"
+    }
+  ]
+}

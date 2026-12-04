@@ -1,0 +1,29 @@
+[
+  {
+    "file": "ml/fixtures/Tomato___healthy.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___healthy/000146ff-92a4-4db6-90ad-8fce2ae4fddd___GH_HL%20Leaf%20259.1.JPG",
+    "gitBlobSha": "7f5035f24eaecb2a6ac3bff21ba5a391b0452d8b",
+    "expectedClass": "Tomato___healthy",
+    "license": "CC-BY-SA-3.0",
+    "attribution": "Mohanty, Hughes and Salathe; PlantVillage",
+    "usage": "Inference smoke fixture only. Not a held-out evaluation: model training overlap is unknown."
+  },
+  {
+    "file": "ml/fixtures/Tomato___Early_blight.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Early_blight/0012b9d2-2130-4a06-a834-b1f3af34f57e___RS_Erly.B%208389.JPG",
+    "gitBlobSha": "26777f17de50332a6bdb9f068e4217167a698e8a",
+    "expectedClass": "Tomato___Early_blight",
+    "license": "CC-BY-SA-3.0",
+    "attribution": "Mohanty, Hughes and Salathe; PlantVillage",
+    "usage": "Inference smoke fixture only. Not a held-out evaluation: model training overlap is unknown."
+  },
+  {
+    "file": "ml/fixtures/Potato___Late_blight.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Potato___Late_blight/0051e5e8-d1c4-4a84-bf3a-a426cdad6285___RS_LB%204640.JPG",
+    "gitBlobSha": "e951184960d9767736e5a89e516979af9beb4821",
+    "expectedClass": "Potato___Late_blight",
+    "license": "CC-BY-SA-3.0",
+    "attribution": "Mohanty, Hughes and Salathe; PlantVillage",
+    "usage": "Inference smoke fixture only. Not a held-out evaluation: model training overlap is unknown."
+  }
+]

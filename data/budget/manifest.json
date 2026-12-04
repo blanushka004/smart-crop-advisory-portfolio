@@ -1,0 +1,54 @@
+{
+  "version": "2026-12-01.2",
+  "files": {
+    "des-2020-21.xlsx": {
+      "url": "https://www.desagri.gov.in/wp-content/uploads/2023/04/Crop-year-wise-2020-21-2.xlsx",
+      "sha256": "66946e6b1e2fc5d825fb0c72e58c2d290e37905f9989d94956f1fe8ee5f188cc"
+    },
+    "des-2021-22.xlsx": {
+      "url": "https://www.desagri.gov.in/wp-content/uploads/2023/06/CS-Consolidated-Crop-year-wise-2021-22-4.xlsx",
+      "sha256": "0648e3f6f361dda62a220d21161a8131b43ea782286940e20895b6309667d6eb"
+    },
+    "kerala-2023-24.html": {
+      "url": "https://ecostat.kerala.gov.in/publication-detail/report-on-cost-of-cultivation-of-important-crops-in-kerala-2023-24",
+      "sha256": "fb4fe54d197558f5d98ce7ec78b4268f426d806461182bc642009494b5c87eee"
+    }
+  },
+  "records": 727,
+  "skipped": [
+    {
+      "sheet": "Coconut AP",
+      "reason": "Coconut age groups and nuts need separate reviewed template; not treated as quintals."
+    },
+    {
+      "sheet": "Coconut Karnataka",
+      "reason": "Coconut age groups and nuts need separate reviewed template; not treated as quintals."
+    },
+    {
+      "sheet": "Coconut Kerala",
+      "reason": "Coconut age groups and nuts need separate reviewed template; not treated as quintals."
+    },
+    {
+      "sheet": "Coconut TN",
+      "reason": "Coconut age groups and nuts need separate reviewed template; not treated as quintals."
+    },
+    {
+      "sheet": "Coconut AP",
+      "reason": "Coconut age groups and nuts need separate reviewed template; not treated as quintals."
+    },
+    {
+      "sheet": "Coconut Karnataka",
+      "reason": "Coconut age groups and nuts need separate reviewed template; not treated as quintals."
+    },
+    {
+      "sheet": "Coconut Kerala",
+      "reason": "Coconut age groups and nuts need separate reviewed template; not treated as quintals."
+    },
+    {
+      "sheet": "Coconut Tamil Nadu",
+      "reason": "Coconut age groups and nuts need separate reviewed template; not treated as quintals."
+    }
+  ],
+  "license": "Public official statistical tables with attribution; no explicit open redistribution license found. Raw retained for audit, no blanket GODL assumption.",
+  "transportNote": "Initial DES host failed TLS verification; retained workbook obtained from official www host with diagnostic certificate verification disabled; identical bytes also returned over official HTTP. Re-fetch defaults to verified TLS. Review hash against official download before external redistribution."
+}

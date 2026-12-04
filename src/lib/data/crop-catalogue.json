@@ -1,0 +1,1996 @@
+[
+  {
+    "id": "paddy",
+    "canonicalName": "Paddy",
+    "category": "cereals",
+    "kind": "annual",
+    "aliases": [
+      "paddy",
+      "rice",
+      "धान",
+      "వరి",
+      "நெல்",
+      "ಭತ್ತ",
+      "നെല്ല്",
+      "भात",
+      "ડાંગર",
+      "ধান",
+      "ਝੋਨਾ",
+      "ଧାନ"
+    ]
+  },
+  {
+    "id": "maize",
+    "canonicalName": "Maize",
+    "category": "cereals",
+    "kind": "annual",
+    "aliases": [
+      "maize",
+      "corn",
+      "मक्का",
+      "మొక్కజొన్న",
+      "மக்காச்சோளம்",
+      "ಮೆಕ್ಕೆಜೋಳ",
+      "ചോളം",
+      "मका",
+      "મકાઈ",
+      "ভুট্টা",
+      "ਮੱਕੀ",
+      "ମକା"
+    ]
+  },
+  {
+    "id": "wheat",
+    "canonicalName": "Wheat",
+    "category": "cereals",
+    "kind": "annual",
+    "aliases": [
+      "wheat",
+      "गेहूँ",
+      "గోధుమ",
+      "கோதுமை",
+      "ಗೋಧಿ",
+      "ഗോതമ്പ്",
+      "गहू",
+      "ઘઉં",
+      "গম",
+      "ਕਣਕ",
+      "ଗହମ"
+    ]
+  },
+  {
+    "id": "barley",
+    "canonicalName": "Barley",
+    "category": "cereals",
+    "kind": "annual",
+    "aliases": [
+      "barley",
+      "जौ",
+      "బార్లీ",
+      "பார்லி",
+      "ಜವೆ ಗೋಧಿ",
+      "ബാർലി",
+      "बार्ली",
+      "જવ",
+      "বার্লি",
+      "ਜੌਂ",
+      "ଯଅ"
+    ]
+  },
+  {
+    "id": "sorghum",
+    "canonicalName": "Sorghum",
+    "category": "millets",
+    "kind": "annual",
+    "aliases": [
+      "sorghum",
+      "jowar",
+      "jowar grain",
+      "ज्वार",
+      "జొన్నలు",
+      "சோளம்",
+      "ಜೋಳ",
+      "ചോളം",
+      "ज्वारी",
+      "જુવાર",
+      "জোয়ার",
+      "ਜਵਾਰ",
+      "ଜୁଆର"
+    ]
+  },
+  {
+    "id": "pearl-millet",
+    "canonicalName": "Pearl millet",
+    "category": "millets",
+    "kind": "annual",
+    "aliases": [
+      "pearl millet",
+      "bajra",
+      "बाजरा",
+      "సజ్జలు",
+      "கம்பு",
+      "ಸಜ್ಜೆ",
+      "കമ്പം",
+      "बाजरी",
+      "બાજરી",
+      "বাজরা",
+      "ਬਾਜਰਾ",
+      "ବାଜରା"
+    ]
+  },
+  {
+    "id": "finger-millet",
+    "canonicalName": "Finger millet",
+    "category": "millets",
+    "kind": "annual",
+    "aliases": [
+      "finger millet",
+      "ragi",
+      "mandua",
+      "रागी",
+      "రాగులు",
+      "ராகி",
+      "ರಾಗಿ",
+      "റാഗി",
+      "नाचणी",
+      "નાગલી (રાગી)",
+      "রাগি",
+      "ਰਾਗੀ",
+      "ମାଣ୍ଡିଆ"
+    ]
+  },
+  {
+    "id": "foxtail-millet",
+    "canonicalName": "Foxtail millet",
+    "category": "millets",
+    "kind": "annual",
+    "aliases": [
+      "foxtail millet",
+      "kangni",
+      "कंगनी",
+      "కొర్రలు",
+      "தினை",
+      "ನವಣೆ",
+      "തിന",
+      "राळा",
+      "કાંગ",
+      "কাকুন",
+      "ਕੰਗਣੀ",
+      "କାଙ୍ଗୁ"
+    ]
+  },
+  {
+    "id": "little-millet",
+    "canonicalName": "Little millet",
+    "category": "millets",
+    "kind": "annual",
+    "aliases": [
+      "little millet",
+      "kutki",
+      "कुटकी",
+      "సామలు",
+      "சாமை",
+      "ಸಾಮೆ",
+      "ചാമ",
+      "કુટકી",
+      "সামা",
+      "ਕੁਟਕੀ",
+      "କୁଟିକି"
+    ]
+  },
+  {
+    "id": "kodo-millet",
+    "canonicalName": "Kodo millet",
+    "category": "millets",
+    "kind": "annual",
+    "aliases": [
+      "kodo millet",
+      "कोदो",
+      "అరికలు",
+      "வரகு",
+      "ಹರಕ",
+      "വരക്",
+      "કોદરી",
+      "কোডো",
+      "ਕੋਦਰਾ",
+      "କୋଦୋ"
+    ]
+  },
+  {
+    "id": "barnyard-millet",
+    "canonicalName": "Barnyard millet",
+    "category": "millets",
+    "kind": "annual",
+    "aliases": [
+      "barnyard millet",
+      "sanwa",
+      "सांवा",
+      "ఊదలు",
+      "குதிரைவாலி",
+      "ಊದಲು",
+      "കുതിരവാലി",
+      "भगर",
+      "સામો",
+      "শ্যামা",
+      "ਸਾਂਵਕ",
+      "ଝୁଙ୍ଗା"
+    ]
+  },
+  {
+    "id": "proso-millet",
+    "canonicalName": "Proso millet",
+    "category": "millets",
+    "kind": "annual",
+    "aliases": [
+      "proso millet",
+      "cheena",
+      "चीना",
+      "వరిగలు",
+      "பனிவரகு",
+      "ಬರಗು",
+      "പനിക് വർഗ്ഗ ധാന്യം",
+      "वरी",
+      "ચીના",
+      "চিনা",
+      "ਚੀਨਾ",
+      "ଚାଇନା ବାଜରା"
+    ]
+  },
+  {
+    "id": "chickpea",
+    "canonicalName": "Bengal Gram",
+    "category": "pulses",
+    "kind": "annual",
+    "aliases": [
+      "bengal gram",
+      "chickpea",
+      "chana",
+      "चना",
+      "శనగ",
+      "கொண்டைக்கடலை",
+      "ಕಡಲೆ",
+      "കടല",
+      "हरभरा",
+      "ચણા",
+      "ছোলা",
+      "ਛੋਲੇ",
+      "ଚଣା"
+    ]
+  },
+  {
+    "id": "pigeon-pea",
+    "canonicalName": "Pigeon pea",
+    "category": "pulses",
+    "kind": "annual",
+    "aliases": [
+      "pigeon pea",
+      "arhar",
+      "tur",
+      "red gram",
+      "अरहर",
+      "కందులు",
+      "துவரை",
+      "ತೊಗರಿ",
+      "തുവര",
+      "तूर",
+      "તુવેર",
+      "অড়হর",
+      "ਅਰਹਰ",
+      "ହରଡ଼"
+    ]
+  },
+  {
+    "id": "green-gram",
+    "canonicalName": "Green Gram",
+    "category": "pulses",
+    "kind": "annual",
+    "aliases": [
+      "green gram",
+      "moong",
+      "mung",
+      "मूंग",
+      "పెసలు",
+      "பச்சைப்பயறு",
+      "ಹೆಸರು ಕಾಳು",
+      "ചെറുപയർ",
+      "मूग",
+      "મગ",
+      "মুগ",
+      "ਮੂੰਗੀ",
+      "ମୁଗ"
+    ]
+  },
+  {
+    "id": "black-gram",
+    "canonicalName": "Black Gram",
+    "category": "pulses",
+    "kind": "annual",
+    "aliases": [
+      "black gram",
+      "urad",
+      "उड़द",
+      "మినుములు",
+      "உளுந்து",
+      "ಉದ್ದು",
+      "ഉഴുന്ന്",
+      "उडीद",
+      "અડદ",
+      "বিউলির ডাল",
+      "ਮਾਂਹ",
+      "ବିରି"
+    ]
+  },
+  {
+    "id": "lentil",
+    "canonicalName": "Lentil",
+    "category": "pulses",
+    "kind": "annual",
+    "aliases": [
+      "lentil",
+      "masoor",
+      "मसूर",
+      "శనగలు",
+      "பருப்பு",
+      "ಮಸೂರ",
+      "പരിപ്പ്",
+      "મસૂર",
+      "মসুর",
+      "ਮਸਰ",
+      "ମସୁର"
+    ]
+  },
+  {
+    "id": "cowpea",
+    "canonicalName": "Cowpea",
+    "category": "pulses",
+    "kind": "annual",
+    "aliases": [
+      "cowpea",
+      "lobia",
+      "लोबिया",
+      "అలసందలు",
+      "தட்டைப்பயறு",
+      "ಅಲಸಂದೆ",
+      "വൻപയർ",
+      "चवळी",
+      "ચોળી",
+      "বরবটি",
+      "ਲੋਬੀਆ",
+      "ବରକୋଳି"
+    ]
+  },
+  {
+    "id": "horse-gram",
+    "canonicalName": "Horse gram",
+    "category": "pulses",
+    "kind": "annual",
+    "aliases": [
+      "horse gram",
+      "kulthi",
+      "कुल्थी",
+      "ఉలవలు",
+      "கொள்ளு",
+      "ಹುರುಳಿ",
+      "മുതിര",
+      "हुलगा",
+      "કળથી",
+      "কোলথী",
+      "ਕੁਲਥੀ",
+      "କୁଳଥ"
+    ]
+  },
+  {
+    "id": "moth-bean",
+    "canonicalName": "Moth bean",
+    "category": "pulses",
+    "kind": "annual",
+    "aliases": [
+      "moth bean",
+      "matki",
+      "मोठ",
+      "మినుము",
+      "நரிப்பயறு",
+      "ಮಡಿಕೆ ಕಾಳು",
+      "മോത്ത് ബീൻ",
+      "मटकी",
+      "મઠ",
+      "মট শিম",
+      "ਮੋਠ",
+      "ମଟ ବୁଟ"
+    ]
+  },
+  {
+    "id": "peas",
+    "canonicalName": "Peas",
+    "category": "pulses",
+    "kind": "annual",
+    "aliases": [
+      "peas",
+      "मटर",
+      "బఠానీలు",
+      "பட்டாணி",
+      "ಬಟಾಣಿ",
+      "പട്ടാണിപ്പയർ",
+      "मटार",
+      "વટાણા",
+      "মটরশুঁটি",
+      "ਮਟਰ",
+      "ମଟର"
+    ]
+  },
+  {
+    "id": "groundnut",
+    "canonicalName": "Groundnut",
+    "category": "oilseeds",
+    "kind": "annual",
+    "aliases": [
+      "groundnut",
+      "peanut",
+      "मूंगफली",
+      "వేరుశెనగ",
+      "நிலக்கடலை",
+      "ಕಡಲೆಕಾಯಿ",
+      "നിലക്കടല",
+      "भुईमूग",
+      "મગફળી",
+      "চিনাবাদাম",
+      "ਮੂੰਗਫਲੀ",
+      "ବାଦାମ"
+    ]
+  },
+  {
+    "id": "soybean",
+    "canonicalName": "Soybean",
+    "category": "oilseeds",
+    "kind": "annual",
+    "aliases": [
+      "soybean",
+      "soyabean",
+      "सोयाबीन",
+      "సోయాబీన్",
+      "சோயாபீன்",
+      "ಸೋಯಾಬೀನ್",
+      "സോയാബീൻ",
+      "સોયાબીન",
+      "সয়াবিন",
+      "ਸੋਇਆਬੀਨ",
+      "ସୋୟାବିନ୍"
+    ]
+  },
+  {
+    "id": "sunflower",
+    "canonicalName": "Sunflower",
+    "category": "oilseeds",
+    "kind": "annual",
+    "aliases": [
+      "sunflower",
+      "सूरजमुखी",
+      "పొద్దుతిరుగుడు",
+      "சூரியகாந்தி",
+      "ಸೂರ್ಯಕಾಂತಿ",
+      "സൂര്യകാന്തി",
+      "सूर्यफूल",
+      "સૂર્યમુખી",
+      "সূর্যমুখী",
+      "ਸੂਰਜਮੁਖੀ",
+      "ସୂର୍ଯ୍ୟମୁଖୀ"
+    ]
+  },
+  {
+    "id": "sesame",
+    "canonicalName": "Sesame",
+    "category": "oilseeds",
+    "kind": "annual",
+    "aliases": [
+      "sesame",
+      "sesamum",
+      "til",
+      "तिल",
+      "నువ్వులు",
+      "எள்",
+      "ಎಳ್ಳು",
+      "എള്ള്",
+      "तीळ",
+      "તલ",
+      "তিল",
+      "ਤਿਲ",
+      "ରାଶି"
+    ]
+  },
+  {
+    "id": "rapeseed-mustard",
+    "canonicalName": "Rapeseed and mustard",
+    "category": "oilseeds",
+    "kind": "annual",
+    "aliases": [
+      "rapeseed and mustard",
+      "r&m",
+      "rapeseed & mustard",
+      "रेपसीड और सरसों",
+      "ఆవాలు మరియు రాప్ సీడ్",
+      "கடுகு மற்றும் கடுகு வகை",
+      "ಸಾಸಿವೆ ಮತ್ತು ಸಾಸಿವೆ ಜಾತಿಗೆ ಸೇರಿದ ಬೆಳೆಗಳು",
+      "റാപ്‌സീഡും കടുകും",
+      "मोहरी आणि राई",
+      "રાય અને સરસવ",
+      "রেপসিড এবং সরিষা",
+      "ਰਾਇਆ ਅਤੇ ਸਰ੍ਹੋਂ",
+      "ସୋରିଷ ଜାତୀୟ ଶସ୍ୟ"
+    ]
+  },
+  {
+    "id": "mustard",
+    "canonicalName": "Mustard",
+    "category": "oilseeds",
+    "kind": "annual",
+    "aliases": [
+      "mustard",
+      "sarson",
+      "सरसों",
+      "ఆవాలు",
+      "கடுகு",
+      "ಸಾಸಿವೆ",
+      "കടുക്",
+      "मोहरी",
+      "સરસવ",
+      "সরিষা",
+      "ਸਰ੍ਹੋਂ",
+      "ସୋରିଷ"
+    ]
+  },
+  {
+    "id": "niger",
+    "canonicalName": "Niger",
+    "category": "oilseeds",
+    "kind": "annual",
+    "aliases": [
+      "niger",
+      "nigerseed",
+      "रामतिल",
+      "గుగ్గిలాలు",
+      "எள்ளு வகை (நைஜர்)",
+      "ಹುಚ್ಚೆಳ್ಳು",
+      "നൈജർ",
+      "करळ",
+      "જીની",
+      "নিগার",
+      "ਨਾਈਜਰ",
+      "ରାଶି (ନାଇଜର)"
+    ]
+  },
+  {
+    "id": "safflower",
+    "canonicalName": "Safflower",
+    "category": "oilseeds",
+    "kind": "annual",
+    "aliases": [
+      "safflower",
+      "कुसुम",
+      "కుసుమలు",
+      "குசும்பா",
+      "ಕುಸುಬೆ",
+      "കുസുമം",
+      "करडई",
+      "કુસુમ",
+      "কুসুম ফুল",
+      "ਕੁਸੁੰਭਾ",
+      "କୁସୁମ"
+    ]
+  },
+  {
+    "id": "castor",
+    "canonicalName": "Castor",
+    "category": "oilseeds",
+    "kind": "annual",
+    "aliases": [
+      "castor",
+      "अरंडी",
+      "ఆముదం",
+      "ஆமணக்கு",
+      "ಹರಳು",
+      "ആവണക്ക്",
+      "एरंड",
+      "એરંડા",
+      "রেড়ির বীজ",
+      "ਅਰੰਡੀ",
+      "ଯଅ"
+    ]
+  },
+  {
+    "id": "linseed",
+    "canonicalName": "Linseed",
+    "category": "oilseeds",
+    "kind": "annual",
+    "aliases": [
+      "linseed",
+      "flax",
+      "अलसी",
+      "అవిసెలు",
+      "அலி விதை",
+      "ಅಗಸೆ",
+      "ചണവിത്ത്",
+      "जवस",
+      "અળસી",
+      "তিসি",
+      "ਅਲਸੀ",
+      "ଅଳସୀ"
+    ]
+  },
+  {
+    "id": "cotton",
+    "canonicalName": "Cotton",
+    "category": "fibre",
+    "kind": "annual",
+    "aliases": [
+      "cotton",
+      "कपास",
+      "పత్తి",
+      "பருத்தி",
+      "ಹತ್ತಿ",
+      "പരുത്തി",
+      "कापूस",
+      "કપાસ",
+      "তুলা",
+      "ਨਰਮਾ",
+      "କପା"
+    ]
+  },
+  {
+    "id": "jute",
+    "canonicalName": "Jute",
+    "category": "fibre",
+    "kind": "annual",
+    "aliases": [
+      "jute",
+      "जूट",
+      "జనపనార",
+      "சணல்",
+      "ಸೆಣಬು",
+      "ചണം",
+      "ताग",
+      "શણ",
+      "পাট",
+      "ਜੂਟ",
+      "ପଟୁଆ"
+    ]
+  },
+  {
+    "id": "mesta",
+    "canonicalName": "Mesta",
+    "category": "fibre",
+    "kind": "annual",
+    "aliases": [
+      "mesta",
+      "मेस्ता",
+      "మెస్తా",
+      "மேஸ்தா",
+      "ಮೆಸ್ತಾ",
+      "മെസ്റ്റ",
+      "મેસ્તા",
+      "মেস্তা",
+      "ਮੇਸਟਾ",
+      "ମେସ୍ତା"
+    ]
+  },
+  {
+    "id": "sunn-hemp",
+    "canonicalName": "Sunn hemp",
+    "category": "fibre",
+    "kind": "annual",
+    "aliases": [
+      "sunn hemp",
+      "सनई",
+      "జనుము",
+      "சணப்பை",
+      "ಸಣಬು",
+      "സൺ ഹെമ്പ്",
+      "अंबाडी",
+      "તાગ",
+      "শণ",
+      "ਸਣ",
+      "ଶଣ"
+    ]
+  },
+  {
+    "id": "sugarcane",
+    "canonicalName": "Sugarcane",
+    "category": "sugar",
+    "kind": "annual",
+    "aliases": [
+      "sugarcane",
+      "गन्ना",
+      "చెరకు",
+      "கரும்பு",
+      "ಕಬ್ಬು",
+      "കരിമ്പ്",
+      "ऊस",
+      "શેરડી",
+      "আখ",
+      "ਗੰਨਾ",
+      "ଆଖୁ"
+    ]
+  },
+  {
+    "id": "sugar-beet",
+    "canonicalName": "Sugar beet",
+    "category": "sugar",
+    "kind": "annual",
+    "aliases": [
+      "sugar beet",
+      "चुकंदर",
+      "షుగర్ బీట్",
+      "சர்க்கரை வள்ளிக்கிழங்கு",
+      "ಸಕ್ಕರೆ ಬೀಟ್",
+      "ഷുഗർ ബീറ്റ്",
+      "बीट",
+      "શક્કરિયાં",
+      "বিট",
+      "ਚੁਕੰਦਰ",
+      "ସୁଗାର ବିଟ୍"
+    ]
+  },
+  {
+    "id": "tomato",
+    "canonicalName": "Tomato",
+    "category": "vegetables",
+    "kind": "annual",
+    "aliases": [
+      "tomato",
+      "टमाटर",
+      "టమోటా",
+      "தக்காளி",
+      "ಟೊಮೆಟೊ",
+      "തക്കാളി",
+      "टोमॅटो",
+      "ટામેટા",
+      "টমেটো",
+      "ਟਮਾਟਰ",
+      "ଟମାଟୋ"
+    ]
+  },
+  {
+    "id": "onion",
+    "canonicalName": "Onion",
+    "category": "vegetables",
+    "kind": "annual",
+    "aliases": [
+      "onion",
+      "प्याज",
+      "ఉల్లిపాయ",
+      "வெங்காயம்",
+      "ಈರುಳ್ಳಿ",
+      "സവാള",
+      "कांदा",
+      "ડુંગળી",
+      "পেঁয়াজ",
+      "ਪਿਆਜ਼",
+      "ପିଆଜ"
+    ]
+  },
+  {
+    "id": "okra",
+    "canonicalName": "Okra",
+    "category": "vegetables",
+    "kind": "annual",
+    "aliases": [
+      "okra",
+      "bhindi",
+      "bhendi",
+      "ladies finger",
+      "भिंडी",
+      "బెండకాయ",
+      "வெண்டைக்காய்",
+      "ಬೆಂಡೆಕಾಯಿ",
+      "വെണ്ട",
+      "भेंडी",
+      "ભીંડા",
+      "ঢেঁড়স",
+      "ਭਿੰਡੀ",
+      "ଭେଣ୍ଡି"
+    ]
+  },
+  {
+    "id": "brinjal",
+    "canonicalName": "Brinjal",
+    "category": "vegetables",
+    "kind": "annual",
+    "aliases": [
+      "brinjal",
+      "eggplant",
+      "बैंगन",
+      "వంకాయ",
+      "கத்தரிக்காய்",
+      "ಬದನೆಕಾಯಿ",
+      "വഴുതന",
+      "वांगी",
+      "રીંગણ",
+      "বেগুন",
+      "ਬੈਂਗਣ",
+      "ବାଇଗଣ"
+    ]
+  },
+  {
+    "id": "cabbage",
+    "canonicalName": "Cabbage",
+    "category": "vegetables",
+    "kind": "annual",
+    "aliases": [
+      "cabbage",
+      "पत्तागोभी",
+      "క్యాబేజీ",
+      "முட்டைக்கோஸ்",
+      "ಕೋಸುಗಡ್ಡೆ",
+      "കാബേജ്",
+      "कोबी",
+      "કોબીજ",
+      "বাঁধাকপি",
+      "ਬੰਦਗੋਭੀ",
+      "କୋବି"
+    ]
+  },
+  {
+    "id": "cauliflower",
+    "canonicalName": "Cauliflower",
+    "category": "vegetables",
+    "kind": "annual",
+    "aliases": [
+      "cauliflower",
+      "फूलगोभी",
+      "కాలీఫ్లవర్",
+      "காலிஃபிளவர்",
+      "ಹೂಕೋಸು",
+      "കോളിഫ്ലവർ",
+      "फ्लॉवर",
+      "ફુલેવર",
+      "ফুলকপি",
+      "ਫੁੱਲਗੋਭੀ",
+      "ଫୁଲକୋବି"
+    ]
+  },
+  {
+    "id": "bitter-gourd",
+    "canonicalName": "Bitter gourd",
+    "category": "vegetables",
+    "kind": "annual",
+    "aliases": [
+      "bitter gourd",
+      "karela",
+      "करेला",
+      "కాకరకాయ",
+      "பாகற்காய்",
+      "ಹಾಗಲಕಾಯಿ",
+      "പാവയ്ക്ക",
+      "कारले",
+      "કારેલા",
+      "করলা",
+      "ਕਰੇਲਾ",
+      "କରଲା"
+    ]
+  },
+  {
+    "id": "ash-gourd",
+    "canonicalName": "Ash gourd",
+    "category": "vegetables",
+    "kind": "annual",
+    "aliases": [
+      "ash gourd",
+      "पेठा",
+      "బూడిద గుమ్మడికాయ",
+      "சாம்பல் பூசணிக்காய்",
+      "ಬೂದುಗುಂಬಳಕಾಯಿ",
+      "കുമ്പളങ്ങ",
+      "कोहळा",
+      "પેઠા",
+      "চাল কুমড়া",
+      "ਪੇਠਾ",
+      "ପାଣି କଖାରୁ"
+    ]
+  },
+  {
+    "id": "snake-gourd",
+    "canonicalName": "Snake gourd",
+    "category": "vegetables",
+    "kind": "annual",
+    "aliases": [
+      "snake gourd",
+      "चिचिंडा",
+      "పొట్లకాయ",
+      "புடலங்காய்",
+      "ಪಡುವಲಕಾಯಿ",
+      "പടവലങ്ങ",
+      "पडवळ",
+      "પડોળા",
+      "চিচিঙ্গা",
+      "ਚਿਚਿੰਡਾ",
+      "ଚିଚିଣ୍ଡା"
+    ]
+  },
+  {
+    "id": "cucumber",
+    "canonicalName": "Cucumber",
+    "category": "vegetables",
+    "kind": "annual",
+    "aliases": [
+      "cucumber",
+      "खीरा",
+      "దోసకాయ",
+      "வெள்ளரிக்காய்",
+      "ಸೌತೆಕಾಯಿ",
+      "വെള്ളരിക്ക",
+      "काकडी",
+      "કાકડી",
+      "শসা",
+      "ਖੀਰਾ",
+      "କାକୁଡ଼ି"
+    ]
+  },
+  {
+    "id": "beans",
+    "canonicalName": "Beans",
+    "category": "vegetables",
+    "kind": "annual",
+    "aliases": [
+      "beans",
+      "फलियां",
+      "చిక్కుడుకాయలు",
+      "பீன்ஸ்",
+      "ಹುರುಳಿಕಾಯಿ",
+      "ബീൻസ്",
+      "घेवडा",
+      "વાલ",
+      "শিম",
+      "ਫਲੀਆਂ",
+      "ଶିମ୍ବ"
+    ]
+  },
+  {
+    "id": "capsicum",
+    "canonicalName": "Pepper, bell",
+    "category": "vegetables",
+    "kind": "annual",
+    "aliases": [
+      "pepper, bell",
+      "bell pepper",
+      "capsicum",
+      "शिमला मिर्च",
+      "మిరప (బెల్ పెప్పర్)",
+      "குடை மிளகாய்",
+      "ದೊಣ್ಣೆ ಮೆಣಸಿನಕಾಯಿ",
+      "മുളക് (ബെൽ പെപ്പർ)",
+      "सिमला मिरची",
+      "કેપ્સિકમ (ઢોબળી મરચા)",
+      "ক্যাপসিকাম",
+      "ਸ਼ਿਮਲਾ ਮਿਰਚ",
+      "କ୍ୟାପସିକମ୍"
+    ]
+  },
+  {
+    "id": "chilli",
+    "canonicalName": "Chilli",
+    "category": "vegetables",
+    "kind": "annual",
+    "aliases": [
+      "chilli",
+      "chili",
+      "मिर्च",
+      "మిరప",
+      "மிளகாய்",
+      "ಮೆಣಸಿನಕಾಯಿ",
+      "മുളക്",
+      "मिरची",
+      "મરચાં",
+      "মরিচ",
+      "ਮਿਰਚ",
+      "ଲଙ୍କା"
+    ]
+  },
+  {
+    "id": "potato",
+    "canonicalName": "Potato",
+    "category": "roots-tubers",
+    "kind": "annual",
+    "aliases": [
+      "potato",
+      "आलू",
+      "బంగాళదుంప",
+      "உருளைக்கிழங்கு",
+      "ಆಲೂಗಡ್ಡೆ",
+      "ഉരുളക്കിഴങ്ങ്",
+      "बटाटा",
+      "બટાકા",
+      "আলু",
+      "ਆਲੂ",
+      "ଆଳୁ"
+    ]
+  },
+  {
+    "id": "cassava",
+    "canonicalName": "Tapioca",
+    "category": "roots-tubers",
+    "kind": "annual",
+    "aliases": [
+      "tapioca",
+      "cassava",
+      "साबूदाना",
+      "కర్రపెండలం",
+      "மரவள்ளிக்கிழங்கு",
+      "ಮರಗೆಣಸು",
+      "മരച്ചീനി",
+      "कसावा",
+      "કસાવા",
+      "কাসাভা",
+      "ਟੈਪੀਓਕਾ",
+      "ସିମା କନ୍ଦ"
+    ]
+  },
+  {
+    "id": "sweet-potato",
+    "canonicalName": "Sweet potato",
+    "category": "roots-tubers",
+    "kind": "annual",
+    "aliases": [
+      "sweet potato",
+      "शकरकंद",
+      "చిలగడదుంప",
+      "சர்க்கரைவள்ளிக் கிழங்கு",
+      "ಸಿಹಿ ಗೆಣಸು",
+      "മധുരക്കിഴങ്ങ്",
+      "रताळे",
+      "શક્કરિયા",
+      "মিষ্টি আলু",
+      "ਸ਼ਕਰਕੰਦੀ",
+      "ମିଠା ଆଳୁ"
+    ]
+  },
+  {
+    "id": "yam",
+    "canonicalName": "Yam",
+    "category": "roots-tubers",
+    "kind": "annual",
+    "aliases": [
+      "yam",
+      "रतालू",
+      "కంద",
+      "சேனைக்கிழங்கு",
+      "ಸುವರ್ಣಗಡ್ಡೆ",
+      "കാച്ചിൽ",
+      "सुरण",
+      "સૂરણ",
+      "ওল",
+      "ਰਤਾਲੂ",
+      "ମୂଳା କନ୍ଦ"
+    ]
+  },
+  {
+    "id": "taro",
+    "canonicalName": "Taro",
+    "category": "roots-tubers",
+    "kind": "annual",
+    "aliases": [
+      "taro",
+      "colocasia",
+      "arbi",
+      "अरबी",
+      "చేమదుంప",
+      "சேப்பங்கிழங்கு",
+      "ಕೆಸುವಿನ ಗಡ್ಡೆ",
+      "ചേമ്പ്",
+      "अळू",
+      "અળવી",
+      "কচু",
+      "ਅਰਬੀ",
+      "ସାରୁ"
+    ]
+  },
+  {
+    "id": "mango",
+    "canonicalName": "Mango",
+    "category": "fruits",
+    "kind": "perennial",
+    "aliases": [
+      "mango",
+      "आम",
+      "మామిడి",
+      "மாம்பழம்",
+      "ಮಾವು",
+      "മാങ്ങ",
+      "आंबा",
+      "કેરી",
+      "আম",
+      "ਅੰਬ",
+      "ଆମ୍ବ"
+    ]
+  },
+  {
+    "id": "banana",
+    "canonicalName": "Banana",
+    "category": "fruits",
+    "kind": "annual",
+    "aliases": [
+      "banana",
+      "केला",
+      "అరటి",
+      "வாழை",
+      "ಬಾಳೆಹಣ್ಣು",
+      "വാഴ",
+      "केळी",
+      "કેળા",
+      "কলা",
+      "ਕੇਲਾ",
+      "କଦଳୀ"
+    ]
+  },
+  {
+    "id": "pineapple",
+    "canonicalName": "Pineapple",
+    "category": "fruits",
+    "kind": "annual",
+    "aliases": [
+      "pineapple",
+      "अनानास",
+      "అనాస",
+      "அன்னாசி",
+      "ಅನಾನಸ್",
+      "കൈതച്ചക്ക",
+      "अननस",
+      "અનાનસ",
+      "আনারস",
+      "ਅਨਾਨਾਸ",
+      "ଅନନ୍ନାସ"
+    ]
+  },
+  {
+    "id": "papaya",
+    "canonicalName": "Papaya",
+    "category": "fruits",
+    "kind": "annual",
+    "aliases": [
+      "papaya",
+      "पपीता",
+      "బొప్పాయి",
+      "பப்பாளி",
+      "ಪಪ್ಪಾಯಿ",
+      "പപ്പായ",
+      "पपई",
+      "પપૈયા",
+      "পেঁপে",
+      "ਪਪੀਤਾ",
+      "ପିଜୁଳି"
+    ]
+  },
+  {
+    "id": "guava",
+    "canonicalName": "Guava",
+    "category": "fruits",
+    "kind": "perennial",
+    "aliases": [
+      "guava",
+      "अमरूद",
+      "జామ",
+      "கொய்யா",
+      "ಸೀಬೆಹಣ್ಣು",
+      "പേരയ്ക്ക",
+      "पेरू",
+      "જામફળ",
+      "পেয়ারা",
+      "ਅਮਰੂਦ",
+      "ପିଜୁଳି"
+    ]
+  },
+  {
+    "id": "grape",
+    "canonicalName": "Grape",
+    "category": "fruits",
+    "kind": "perennial",
+    "aliases": [
+      "grape",
+      "grapes",
+      "अंगूर",
+      "ద్రాక్ష",
+      "திராட்சை",
+      "ದ್ರಾಕ್ಷಿ",
+      "മുന്തിരി",
+      "द्राक्ष",
+      "દ્રાક્ષ",
+      "আঙ্গুর",
+      "ਅੰਗੂਰ",
+      "ଅଙ୍ଗୁର"
+    ]
+  },
+  {
+    "id": "pomegranate",
+    "canonicalName": "Pomegranate",
+    "category": "fruits",
+    "kind": "perennial",
+    "aliases": [
+      "pomegranate",
+      "अनार",
+      "దానిమ్మ",
+      "மாதுளை",
+      "ದಾಳಿಂಬೆ",
+      "മാതളനാരങ്ങ",
+      "डाळिंब",
+      "દાડમ",
+      "ডালিম",
+      "ਅਨਾਰ",
+      "ଡାଳିମ୍ବ"
+    ]
+  },
+  {
+    "id": "apple",
+    "canonicalName": "Apple",
+    "category": "fruits",
+    "kind": "perennial",
+    "aliases": [
+      "apple",
+      "सेब",
+      "యాపిల్",
+      "ஆப்பிள்",
+      "ಸೇಬು",
+      "ആപ്പിൾ",
+      "सफरचंद",
+      "સફરજન",
+      "আপেল",
+      "ਸੇਬ",
+      "ସେଓ"
+    ]
+  },
+  {
+    "id": "orange",
+    "canonicalName": "Orange",
+    "category": "fruits",
+    "kind": "perennial",
+    "aliases": [
+      "orange",
+      "संतरा",
+      "నారింజ",
+      "ஆரஞ்சு",
+      "ಕಿತ್ತಳೆ",
+      "ഓറഞ്ച്",
+      "संत्री",
+      "નારંગી",
+      "কমলা",
+      "ਸੰਤਰਾ",
+      "କମଳା"
+    ]
+  },
+  {
+    "id": "sapota",
+    "canonicalName": "Sapota",
+    "category": "fruits",
+    "kind": "perennial",
+    "aliases": [
+      "sapota",
+      "chikoo",
+      "चीकू",
+      "సపోటా",
+      "சப்போட்டா",
+      "ಸಪೋಟ",
+      "സപ്പോട്ട",
+      "चिकू",
+      "ચીકુ",
+      "সফেদা",
+      "ਚੀਕੂ",
+      "ସପେଟା"
+    ]
+  },
+  {
+    "id": "litchi",
+    "canonicalName": "Litchi",
+    "category": "fruits",
+    "kind": "perennial",
+    "aliases": [
+      "litchi",
+      "lychee",
+      "लीची",
+      "లీచీ",
+      "லிச்சி",
+      "ಲಿಚಿ",
+      "ലിച്ചി",
+      "लिची",
+      "લીચી",
+      "লিচু",
+      "ਲੀਚੀ",
+      "ଲିଚୁ"
+    ]
+  },
+  {
+    "id": "aonla",
+    "canonicalName": "Aonla",
+    "category": "fruits",
+    "kind": "perennial",
+    "aliases": [
+      "aonla",
+      "amla",
+      "आंवला",
+      "ఉసిరి",
+      "நெல்லிக்காய்",
+      "ನೆಲ್ಲಿಕಾಯಿ",
+      "നെല്ലിക്ക",
+      "आवळा",
+      "આમળા",
+      "আমলকী",
+      "ਆਂਵਲਾ",
+      "ଅଁଳା"
+    ]
+  },
+  {
+    "id": "ber",
+    "canonicalName": "Ber",
+    "category": "fruits",
+    "kind": "perennial",
+    "aliases": [
+      "ber",
+      "बेर",
+      "రేగు",
+      "இலந்தை",
+      "ಬೋರೆಹಣ್ಣು",
+      "ഇലന്തപ്പഴം",
+      "बोर",
+      "બોર",
+      "কুল",
+      "ਬੇਰ",
+      "ବରକୋଳି"
+    ]
+  },
+  {
+    "id": "strawberry",
+    "canonicalName": "Strawberry",
+    "category": "fruits",
+    "kind": "annual",
+    "aliases": [
+      "strawberry",
+      "स्ट्रॉबेरी",
+      "స్ట్రాబెర్రీ",
+      "ஸ்ட்ராபெர்ரி",
+      "ಸ್ಟ್ರಾಬೆರಿ",
+      "സ്ട്രോബെറി",
+      "સ્ટ્રોબેરી",
+      "স্ট্রবেরি",
+      "ਸਟ੍ਰਾਬੇਰੀ",
+      "ଷ୍ଟ୍ରବେରୀ"
+    ]
+  },
+  {
+    "id": "black-pepper",
+    "canonicalName": "Black pepper",
+    "category": "spices",
+    "kind": "perennial",
+    "aliases": [
+      "black pepper",
+      "काली मिर्च",
+      "నల్ల మిరియాలు",
+      "கருமிளகு",
+      "ಕರಿಮೆಣಸು",
+      "കുരുമുളക്",
+      "काळी मिरी",
+      "કાળા મરી",
+      "গোলমরিচ",
+      "ਕਾਲੀ ਮਿਰਚ",
+      "ଗୋଲମରିଚ"
+    ]
+  },
+  {
+    "id": "ginger",
+    "canonicalName": "Ginger",
+    "category": "spices",
+    "kind": "annual",
+    "aliases": [
+      "ginger",
+      "अदरक",
+      "అల్లం",
+      "இஞ்சி",
+      "ಶುಂಠಿ",
+      "ഇഞ്ചി",
+      "आले",
+      "આદુ",
+      "আদা",
+      "ਅਦਰਕ",
+      "ଅଦା"
+    ]
+  },
+  {
+    "id": "turmeric",
+    "canonicalName": "Turmeric",
+    "category": "spices",
+    "kind": "annual",
+    "aliases": [
+      "turmeric",
+      "हल्दी",
+      "పసుపు",
+      "மஞ்சள்",
+      "ಅರಿಶಿನ",
+      "മഞ്ഞൾ",
+      "हळद",
+      "હળદર",
+      "হলুদ",
+      "ਹਲਦੀ",
+      "ହଳଦୀ"
+    ]
+  },
+  {
+    "id": "cardamom",
+    "canonicalName": "Cardamom",
+    "category": "spices",
+    "kind": "perennial",
+    "aliases": [
+      "cardamom",
+      "इलायची",
+      "యాలకులు",
+      "ஏலக்காய்",
+      "ಏಲಕ್ಕಿ",
+      "ഏലം",
+      "वेलची",
+      "એલચી",
+      "এলাচ",
+      "ਇਲਾਇਚੀ",
+      "ଅଳେଇଚ"
+    ]
+  },
+  {
+    "id": "coriander",
+    "canonicalName": "Coriander",
+    "category": "spices",
+    "kind": "annual",
+    "aliases": [
+      "coriander",
+      "धनिया",
+      "ధనియాలు",
+      "கொத்தமல்லி",
+      "ಕೊತ್ತಂಬರಿ",
+      "മല്ലി",
+      "कोथिंबीर",
+      "ધાણા",
+      "ধনে",
+      "ਧਨੀਆ",
+      "ଧନିଆ"
+    ]
+  },
+  {
+    "id": "cumin",
+    "canonicalName": "Cumin",
+    "category": "spices",
+    "kind": "annual",
+    "aliases": [
+      "cumin",
+      "jeera",
+      "जीरा",
+      "జీలకర్ర",
+      "சீரகம்",
+      "ಜೀರಿಗೆ",
+      "ജീരകം",
+      "जिरे",
+      "જીરું",
+      "জিরা",
+      "ਜੀਰਾ",
+      "ଜିରା"
+    ]
+  },
+  {
+    "id": "fennel",
+    "canonicalName": "Fennel",
+    "category": "spices",
+    "kind": "annual",
+    "aliases": [
+      "fennel",
+      "सौंफ",
+      "సోపు",
+      "சோம்பு",
+      "ಸೋಂಪು",
+      "പെരുംജീരകം",
+      "बडीशेप",
+      "વરિયાળી",
+      "মৌরি",
+      "ਸੌਂਫ",
+      "ମହୁରୀ"
+    ]
+  },
+  {
+    "id": "fenugreek",
+    "canonicalName": "Fenugreek",
+    "category": "spices",
+    "kind": "annual",
+    "aliases": [
+      "fenugreek",
+      "methi",
+      "मेथी",
+      "మెంతులు",
+      "வெந்தயம்",
+      "ಮೆಂತ್ಯ",
+      "ഉലുവ",
+      "મેથી",
+      "মেথি",
+      "ਮੇਥੀ",
+      "ମେଥି"
+    ]
+  },
+  {
+    "id": "garlic",
+    "canonicalName": "Garlic",
+    "category": "spices",
+    "kind": "annual",
+    "aliases": [
+      "garlic",
+      "लहसुन",
+      "వెల్లుల్లి",
+      "பூண்டு",
+      "ಬೆಳ್ಳುಳ್ಳಿ",
+      "വെളുത്തുള്ളി",
+      "लसूण",
+      "લસણ",
+      "রসুন",
+      "ਲਸਣ",
+      "ରସୁଣ"
+    ]
+  },
+  {
+    "id": "clove",
+    "canonicalName": "Clove",
+    "category": "spices",
+    "kind": "perennial",
+    "aliases": [
+      "clove",
+      "लौंग",
+      "లవంగాలు",
+      "கிராம்பு",
+      "ಲವಂಗ",
+      "ഗ്രാമ്പൂ",
+      "लवंग",
+      "લવિંગ",
+      "লবঙ্গ",
+      "ਲੌਂਗ",
+      "ଲବଙ୍ଗ"
+    ]
+  },
+  {
+    "id": "nutmeg",
+    "canonicalName": "Nutmeg",
+    "category": "spices",
+    "kind": "perennial",
+    "aliases": [
+      "nutmeg",
+      "जायफल",
+      "జాజికాయ",
+      "ஜாதிக்காய்",
+      "ಜಾಜಿಕಾಯಿ",
+      "ജാതിക്ക",
+      "जायफळ",
+      "જાયફળ",
+      "জায়ফল",
+      "ਜਾਇਫਲ",
+      "ଜାଇଫଳ"
+    ]
+  },
+  {
+    "id": "coconut",
+    "canonicalName": "Coconut",
+    "category": "plantation",
+    "kind": "perennial",
+    "aliases": [
+      "coconut",
+      "नारियल",
+      "కొబ్బరి",
+      "தேங்காய்",
+      "ತೆಂಗಿನಕಾಯಿ",
+      "തെങ്ങ്",
+      "नारळ",
+      "નાળિયેર",
+      "নারকেল",
+      "ਨਾਰੀਅਲ",
+      "ନଡ଼ିଆ"
+    ]
+  },
+  {
+    "id": "arecanut",
+    "canonicalName": "Arecanut",
+    "category": "plantation",
+    "kind": "perennial",
+    "aliases": [
+      "arecanut",
+      "areca nut",
+      "सुपारी",
+      "వక్క",
+      "பாக்கு",
+      "ಅಡಿಕೆ",
+      "കമുക്",
+      "સોપારી",
+      "সুপারি",
+      "ਸੁਪਾਰੀ",
+      "ଗୁଆ"
+    ]
+  },
+  {
+    "id": "tea",
+    "canonicalName": "Tea",
+    "category": "plantation",
+    "kind": "perennial",
+    "aliases": [
+      "tea",
+      "चाय",
+      "తేయాకు",
+      "தேயிலை",
+      "ಚಹಾ",
+      "ചായ",
+      "चहा",
+      "ચા",
+      "চা",
+      "ਚਾਹ",
+      "ଚା"
+    ]
+  },
+  {
+    "id": "coffee",
+    "canonicalName": "Coffee",
+    "category": "plantation",
+    "kind": "perennial",
+    "aliases": [
+      "coffee",
+      "कॉफी",
+      "కాఫీ",
+      "காபி",
+      "ಕಾಫಿ",
+      "കാപ്പി",
+      "કોફી",
+      "কফি",
+      "ਕੌਫੀ",
+      "କଫି"
+    ]
+  },
+  {
+    "id": "rubber",
+    "canonicalName": "Rubber",
+    "category": "plantation",
+    "kind": "perennial",
+    "aliases": [
+      "rubber",
+      "रबर",
+      "రబ్బరు",
+      "ரப்பர்",
+      "ರಬ್ಬರ್",
+      "റബ്ബർ",
+      "રબર",
+      "রাবার",
+      "ਰਬੜ",
+      "ରବର"
+    ]
+  },
+  {
+    "id": "cashew",
+    "canonicalName": "Cashew",
+    "category": "plantation",
+    "kind": "perennial",
+    "aliases": [
+      "cashew",
+      "काजू",
+      "జీడిపప్పు",
+      "முந்திரி",
+      "ಗೋಡಂಬಿ",
+      "കശുവണ്ടി",
+      "કાજુ",
+      "কাজু",
+      "ਕਾਜੂ",
+      "କାଜୁ"
+    ]
+  },
+  {
+    "id": "cocoa",
+    "canonicalName": "Cocoa",
+    "category": "plantation",
+    "kind": "perennial",
+    "aliases": [
+      "cocoa",
+      "कोको",
+      "కోకో",
+      "கோகோ",
+      "ಕೋಕೋ",
+      "കൊക്കോ",
+      "કોકો",
+      "কোকো",
+      "ਕੋਕੋ",
+      "କୋକୋ"
+    ]
+  },
+  {
+    "id": "fodder-maize",
+    "canonicalName": "Fodder maize",
+    "category": "fodder",
+    "kind": "annual",
+    "aliases": [
+      "fodder maize",
+      "चारा मक्का",
+      "మేత మొక్కజొన్న",
+      "தீவன மக்காச்சோளம்",
+      "ಮೇವು ಜೋಳ",
+      "തീറ്റച്ചോളം",
+      "चारा मका",
+      "ચારો મકાઈ",
+      "পশুখাদ্য ভুট্টা",
+      "ਚਾਰਾ ਮੱਕੀ",
+      "ଚାରା ମକା"
+    ]
+  },
+  {
+    "id": "napier",
+    "canonicalName": "Napier grass",
+    "category": "fodder",
+    "kind": "perennial",
+    "aliases": [
+      "napier grass",
+      "napier",
+      "नेपियर घास",
+      "నేపియర్ గడ్డి",
+      "நேப்பியர் புல்",
+      "ನೇಪಿಯರ್ ಹುಲ್ಲು",
+      "നേപ്പിയർ പുല്ല്",
+      "नेपिअर गवत",
+      "નેપિયર ઘાસ",
+      "নেপিয়ার ঘাস",
+      "ਨੇਪੀਅਰ ਘਾਹ",
+      "ନେପିଅର ଘାସ"
+    ]
+  },
+  {
+    "id": "berseem",
+    "canonicalName": "Berseem",
+    "category": "fodder",
+    "kind": "annual",
+    "aliases": [
+      "berseem",
+      "बरसीम",
+      "బెర్సీమ్",
+      "பெர்சீம்",
+      "ಬರ್ಸೀಮ್",
+      "ബെർസീം",
+      "બરસિમ",
+      "বারসিম",
+      "ਬਰਸੀਮ",
+      "ବରସିମ"
+    ]
+  },
+  {
+    "id": "lucerne",
+    "canonicalName": "Lucerne",
+    "category": "fodder",
+    "kind": "perennial",
+    "aliases": [
+      "lucerne",
+      "alfalfa",
+      "ल्यूसर्न",
+      "లూసర్న్",
+      "லூசர்ன்",
+      "ಲೂಸರ್ನ್",
+      "ലൂസേൺ",
+      "ल्युसर्न",
+      "લ્યુસર્ન",
+      "লুসার্ন",
+      "ਲੂਸਰਨ",
+      "ଲୁସର୍ନ"
+    ]
+  },
+  {
+    "id": "marigold",
+    "canonicalName": "Marigold",
+    "category": "flowers",
+    "kind": "annual",
+    "aliases": [
+      "marigold",
+      "गेंदा",
+      "బంతి పువ్వు",
+      "சாமந்தி",
+      "ಚೆಂಡು ಹೂವು",
+      "ചെണ്ടുമല്ലി",
+      "झेंडू",
+      "ગલગોટો",
+      "গাঁদা",
+      "ਗੈਂਦਾ",
+      "ଗେଣ୍ଡୁ"
+    ]
+  },
+  {
+    "id": "jasmine",
+    "canonicalName": "Jasmine",
+    "category": "flowers",
+    "kind": "perennial",
+    "aliases": [
+      "jasmine",
+      "चमेली",
+      "మల్లె పువ్వు",
+      "மல்லிகை",
+      "ಮಲ್ಲಿಗೆ",
+      "മുല്ല",
+      "जाई",
+      "જુઈ",
+      "জুঁই",
+      "ਚਮੇਲੀ",
+      "ଜାଇ"
+    ]
+  },
+  {
+    "id": "rose",
+    "canonicalName": "Rose",
+    "category": "flowers",
+    "kind": "perennial",
+    "aliases": [
+      "rose",
+      "गुलाब",
+      "గులాబీ",
+      "ரோஜா",
+      "ಗುಲಾಬಿ",
+      "റോസ്",
+      "ગુલાબ",
+      "গোলাপ",
+      "ਗੁਲਾਬ",
+      "ଗୋଲାପ"
+    ]
+  },
+  {
+    "id": "chrysanthemum",
+    "canonicalName": "Chrysanthemum",
+    "category": "flowers",
+    "kind": "annual",
+    "aliases": [
+      "chrysanthemum",
+      "गुलदाउदी",
+      "చామంతి",
+      "சாமந்திப்பூ",
+      "ಸೇವಂತಿಗೆ",
+      "ജമന്തി",
+      "शेवंती",
+      "સેવંતી",
+      "চন্দ্রমল্লিকা",
+      "ਗੁਲਦਾਉਦੀ",
+      "ସେବତୀ"
+    ]
+  },
+  {
+    "id": "tuberose",
+    "canonicalName": "Tuberose",
+    "category": "flowers",
+    "kind": "annual",
+    "aliases": [
+      "tuberose",
+      "रजनीगंधा",
+      "సంపెంగ",
+      "சம்பங்கி",
+      "ಸುಗಂಧರಾಜ",
+      "സന്ധ്യാപുഷ്പം",
+      "निशिगंध",
+      "નિશીગંધા",
+      "রজনীগন্ধা",
+      "ਰਜਨੀਗੰਧਾ",
+      "ରଜନୀଗନ୍ଧା"
+    ]
+  },
+  {
+    "id": "lemongrass",
+    "canonicalName": "Lemongrass",
+    "category": "medicinal-aromatic",
+    "kind": "perennial",
+    "aliases": [
+      "lemongrass",
+      "लेमनग्रास",
+      "నిమ్మగడ్డి",
+      "எலுமிச்சை புல்",
+      "ಲೆಮನ್ ಗ್ರಾಸ್",
+      "ലെമൺഗ്രാസ്",
+      "લીંબુ ઘાસ",
+      "লেমনগ্রাস",
+      "ਲੈਮਨਗ੍ਰਾਸ",
+      "ଲେମନଗ୍ରାସ"
+    ]
+  },
+  {
+    "id": "mint",
+    "canonicalName": "Mint",
+    "category": "medicinal-aromatic",
+    "kind": "annual",
+    "aliases": [
+      "mint",
+      "mentha",
+      "पुदीना",
+      "పుదీనా",
+      "புதினா",
+      "ಪುದೀನಾ",
+      "പുതിന",
+      "पुदिना",
+      "ફુદીનો",
+      "পুদিনা",
+      "ਪੁਦੀਨਾ",
+      "ପୁଦିନା"
+    ]
+  },
+  {
+    "id": "ashwagandha",
+    "canonicalName": "Ashwagandha",
+    "category": "medicinal-aromatic",
+    "kind": "annual",
+    "aliases": [
+      "ashwagandha",
+      "अश्वगंधा",
+      "అశ్వగంధ",
+      "அஸ்வகந்தா",
+      "ಅಶ್ವಗಂಧ",
+      "അശ്വഗന്ധ",
+      "અશ્વગંધા",
+      "অশ্বগন্ধা",
+      "ਅਸ਼ਵਗੰਧਾ",
+      "ଅଶ୍ୱଗନ୍ଧା"
+    ]
+  },
+  {
+    "id": "aloe",
+    "canonicalName": "Aloe vera",
+    "category": "medicinal-aromatic",
+    "kind": "perennial",
+    "aliases": [
+      "aloe vera",
+      "एलोवेरा",
+      "కలబంద",
+      "கற்றாழை",
+      "ಲೋಳೆಸರ",
+      "കറ്റാർവാഴ",
+      "कोरफड",
+      "એલોવેરા",
+      "ঘৃতকুমারী",
+      "ਐਲੋਵੇਰਾ",
+      "ଘିକୁଆଁରୀ"
+    ]
+  },
+  {
+    "id": "tulsi",
+    "canonicalName": "Tulsi",
+    "category": "medicinal-aromatic",
+    "kind": "perennial",
+    "aliases": [
+      "tulsi",
+      "holy basil",
+      "तुलसी",
+      "తులసి",
+      "துளசி",
+      "ತುಳಸಿ",
+      "തുളസി",
+      "तुळस",
+      "તુલસી",
+      "তুলসী",
+      "ਤੁਲਸੀ",
+      "ତୁଳସୀ"
+    ]
+  },
+  {
+    "id": "vetiver",
+    "canonicalName": "Vetiver",
+    "category": "medicinal-aromatic",
+    "kind": "perennial",
+    "aliases": [
+      "vetiver",
+      "खस",
+      "వట్టివేరు",
+      "வெட்டிவேர்",
+      "ವಟ್ಟಿ ಬೇರು",
+      "രാമച്ചം",
+      "वाळा",
+      "ખસ",
+      "ভেটিভার",
+      "ਖਸ",
+      "ବେଣାମୂଳ"
+    ]
+  },
+  {
+    "id": "patchouli",
+    "canonicalName": "Patchouli",
+    "category": "medicinal-aromatic",
+    "kind": "perennial",
+    "aliases": [
+      "patchouli",
+      "पचौली",
+      "పచ్చోలి",
+      "பச்சோலி",
+      "ಪಚೌಲಿ",
+      "പച്ചോളി",
+      "પચૌલી",
+      "প্যাচৌলি",
+      "ਪੈਚੌਲੀ",
+      "ପାଚୁଲି"
+    ]
+  }
+]

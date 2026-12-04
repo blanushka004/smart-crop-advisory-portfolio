@@ -1,0 +1,16 @@
+{
+  "source": "https://huggingface.co/Khawajaa/plant-disease-detector/resolve/3fc448a4080eca42e1540ba8a672f1682110d798/best_model.pth",
+  "revision": "3fc448a4080eca42e1540ba8a672f1682110d798",
+  "sha256": "404d5262685e3685694b43e48a7242b7f403d6bfb8f5040e5f295b3caa24489b",
+  "bytes": 74704085,
+  "license": "MIT",
+  "sourceRevision": "2a7a53c052dc98a7773dac11187f5ba61246d93c",
+  "upstreamHeldOut": {
+    "source": "https://huggingface.co/Khawajaa/plant-disease-detector",
+    "images": 6899,
+    "top1Accuracy": 0.9868,
+    "balancedAccuracy": 0.9875,
+    "macroF1": 0.9864,
+    "locallyReproduced": false
+  }
+}

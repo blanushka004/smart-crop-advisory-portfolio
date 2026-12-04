@@ -1,0 +1,54 @@
+
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isSignedIn() { return request.auth != null; }
+    function isOwner(userId) { return isSignedIn() && request.auth.uid == userId; }
+
+    match /farmers/{farmerId} {
+      function validActiveSession() {
+        // Clearing/omitting a pointer or preserving it allows normal profile edits.
+        // A new pointer must resolve inside this owner's path after the batch.
+        return request.resource.data.get('activeCropSessionId', null) == null
+          || (resource != null
+              && request.resource.data.activeCropSessionId == resource.data.get('activeCropSessionId', null))
+          || (request.resource.data.activeCropSessionId is string
+              && existsAfter(/databases/$(database)/documents/farmers/$(farmerId)/crop_sessions/$(request.resource.data.activeCropSessionId)));
+      }
+      // Do not add an unconditional profile write allow: it bypasses this check.
+      allow get, delete: if isOwner(farmerId);
+      allow create, update: if isOwner(farmerId) && validActiveSession();
+      
+      match /chat_messages/{messageId} {
+        allow read, delete: if isOwner(farmerId);
+        allow create, update: if isOwner(farmerId)
+          && request.resource.data.farmerId == farmerId;
+      }
+      
+      match /yield_records/{recordId} {
+        allow read, write: if isOwner(farmerId);
+      }
+      match /crop_sessions/{sessionId} {
+        allow read, delete: if isOwner(farmerId);
+        allow create, update: if isOwner(farmerId)
+          && request.resource.data.farmerId == farmerId
+          && request.resource.data.id == sessionId
+          && request.resource.data.farmArea > 0
+          && request.resource.data.farmAreaUnit in ['acre', 'hectare'];
+      }
+      match /soil_analyses/{analysisId} {
+        allow read, write: if isOwner(farmerId);
+      }
+      match /diagnoses/{diagnosisId} {
+        allow read, write: if isOwner(farmerId);
+      }
+      match /expenses/{expenseId} {
+        allow read, write: if isOwner(farmerId);
+      }
+    }
+
+    match /locations/{id} { allow read: if isSignedIn(); }
+    match /weather/{id} { allow read: if isSignedIn(); }
+    match /soil_reports/{id} { allow read: if isSignedIn(); }
+  }
+}
