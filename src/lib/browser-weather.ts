@@ -1,4 +1,6 @@
 import { getWeatherAction } from '@/app/weather/actions';
+import { loadDictionary } from '@/lib/browser-translations';
+import { translateFrom } from '@/lib/translate-from';
 import { localizeWeather } from '@/lib/localized-weather';
 import { requiredNumber } from '@/lib/validation';
 import { referenceWeather } from '@/lib/weather';
@@ -15,7 +17,8 @@ export async function getWeatherWithFallback(formData: FormData, signal: AbortSi
     const forecast = await fetchForecast(latitude, longitude, {
       signal: AbortSignal.any([signal, AbortSignal.timeout(10000)]),
     });
-    return { weather: localizeWeather(referenceWeather(forecast, farmerContext), language) };
+    const dictionary = await loadDictionary(language);
+    return { weather: localizeWeather(referenceWeather(forecast, farmerContext), value => translateFrom(dictionary, language, value)) };
   } catch {
     return result;
   }

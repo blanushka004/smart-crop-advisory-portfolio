@@ -8,13 +8,13 @@ import { useUser } from '@/firebase';
 import { AdviceAudio, adviceAudioCacheKey } from '@/lib/advice-audio';
 import { getSpeech } from '@/app/actions';
 import { getLanguage } from '@/lib/languages';
-import { translate } from '@/lib/translations';
+import { useBrowserTranslation } from '@/lib/browser-translations';
 
 export function AdviceVoice({ text, requestKey, language: languageOverride }: { text: string; requestKey: string; language?: string }) {
   const app = useLocationContext();
   const language = languageOverride || app.language;
   const languageConfig = getLanguage(language);
-  const t = (key: string) => translate(language, key);
+  const t = useBrowserTranslation(language);
   const { user } = useUser();
   const pathname = usePathname();
   const [state, setState] = useState<'idle' | 'loading' | 'playing' | 'error'>('idle');

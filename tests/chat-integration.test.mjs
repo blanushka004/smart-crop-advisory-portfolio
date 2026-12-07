@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import ts from 'typescript';
 import * as farmer from '../src/lib/farmer.ts';
 import * as languages from '../src/lib/languages.ts';
+import * as localizedLabel from '../src/lib/localized-label.ts';
 import { sessionProfile } from '../src/lib/session.ts';
 import { cropActions } from '../src/lib/weather.ts';
 import { createRequire } from 'node:module';
@@ -59,6 +60,7 @@ function chatHarness(initialHistories = {}) {
     },
     'firebase/firestore': { doc: (...args) => args.slice(1).join('/'), collection: (...args) => args.slice(1).join('/'), setDoc: async () => {} },
     '@/firebase/chat-history': {
+      searchFarmerQuestions: () => [],
       selectOwnedChatHistory: (uid, sessionId, documents, maximum = 20) => documents
         .filter(item => (item.farmerId == null || item.farmerId === uid) && (item.sessionId ?? null) === sessionId)
         .sort((a, b) => String(a.createdAt).localeCompare(String(b.createdAt))).slice(-maximum),
@@ -78,7 +80,8 @@ function chatHarness(initialHistories = {}) {
     },
     '@/app/actions': { getAdvisory: input => new Promise(resolve => requests.push({ input, resolve })), getSpeech: input => new Promise(resolve => speechRequests.push({ input, resolve })), translateChatMessagesAction: async () => ({ translations: [] }) },
     '@/lib/advice-audio': { stopAdviceAudio: () => {} },
-    '@/lib/farmer': farmer, '@/lib/languages': languages, '@/lib/chat-language': chatLanguage, '@/lib/translations': { translate: (_language, key) => key }, '@/lib/utils': { cn: (...args) => args.filter(Boolean).join(' ') },
+    '@/lib/localized-label': localizedLabel,
+    '@/lib/farmer': farmer, '@/lib/languages': languages, '@/lib/chat-language': chatLanguage, '@/lib/browser-translations': { useBrowserTranslation: () => key => key }, '@/lib/utils': { cn: (...args) => args.filter(Boolean).join(' ') },
     '@/hooks/use-toast': { useToast: () => ({ toast }) },
   };
   const js = ts.transpileModule(fs.readFileSync(new URL('../src/components/features/chat-interface.tsx', import.meta.url), 'utf8'), { compilerOptions: { jsx: ts.JsxEmit.ReactJSX, module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2020 } }).outputText;

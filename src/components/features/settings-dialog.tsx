@@ -19,7 +19,7 @@ import {
 import { useLocationContext } from "@/components/features/permissions-manager";
 import { Settings, Languages, MapPin } from "lucide-react";
 import { languages } from "@/lib/languages";
-import { useState, useEffect, useRef } from 'react';
+import { useState, useEffect, useRef, type FormEvent } from 'react';
 import { useFarmer } from '@/hooks/use-farmer';
 import { useUser, useFirestore } from '@/firebase';
 import { doc, setDoc } from 'firebase/firestore';
@@ -30,9 +30,12 @@ import { Button } from "@/components/ui/button";
 export function SettingsDialog() {
   const { profile } = useFarmer();
   const { user } = useUser(); const firestore = useFirestore(); const { toast } = useToast();
-  const [name, setName] = useState(''); const [saving, setSaving] = useState(false);
+  const [open, setOpen] = useState(false);
+  const [name, setName] = useState('');
+  const [saving, setSaving] = useState(false);
   const currentUid = useRef(user?.uid); currentUid.current = user?.uid;
-  useEffect(() => { setName(profile?.name || ''); setSaving(false); }, [profile?.name, user?.uid]);
+  useEffect(() => { setName(profile?.name ?? ''); }, [profile?.name, user?.uid]);
+  useEffect(() => { setSaving(false); }, [user?.uid]);
   const { 
     t, 
     language, 
@@ -40,12 +43,18 @@ export function SettingsDialog() {
     requestLocation,
   } = useLocationContext();
 
-  const saveName = async () => {
+  const saveName = async (event: FormEvent<HTMLFormElement>) => {
+    event.preventDefault();
     if (!user || saving) return;
     const uid = user.uid;
     setSaving(true);
     try {
       await setDoc(doc(firestore, 'farmers', uid), { name: name.trim(), nameConfirmedBy: uid }, { merge: true });
+      if (currentUid.current === uid) {
+        setName(name.trim());
+        setOpen(false);
+        toast({ title: t('Confirmed farm details saved.') });
+      }
     } catch {
       if (currentUid.current === uid) toast({ variant: 'destructive', title: t('Error'), description: t('Your farm information was not saved. Check your connection and try again.') });
     } finally {
@@ -54,7 +63,7 @@ export function SettingsDialog() {
   };
 
   return (
-    <Dialog>
+    <Dialog open={open} onOpenChange={setOpen}>
       <DialogTrigger asChild>
         <Button data-testid="settings-trigger" variant="ghost" className="w-full justify-start gap-2">
           <Settings className="h-5 w-5" />
@@ -69,7 +78,20 @@ export function SettingsDialog() {
           </DialogDescription>
         </DialogHeader>
         <div className="grid gap-6 py-4">
-          <div className="space-y-2"><Label htmlFor="saved-farmer-name">{t('Full Name')}</Label><Input id="saved-farmer-name" value={name} onChange={e => setName(e.target.value)} /><Button disabled={saving || !user} onClick={() => void saveName()}>{t('Confirm name')}</Button></div>
+          <form className="space-y-2" onSubmit={saveName} aria-busy={saving}>
+            <Label htmlFor="saved-farmer-name">{t('Full Name')}</Label>
+            <Input
+              id="saved-farmer-name"
+              value={name}
+              autoComplete="nickname"
+              disabled={saving || !user}
+              onChange={event => setName(event.target.value)}
+            />
+            <Button type="submit" disabled={saving || !user}>
+              {saving && <span aria-hidden="true" className="size-4 animate-spin rounded-full border-2 border-current border-r-transparent" />}
+              {t('Save name')}
+            </Button>
+          </form>
           <div className="flex items-center justify-between space-x-2">
             <div className="flex flex-col space-y-1">
               <Label className="flex items-center gap-2">

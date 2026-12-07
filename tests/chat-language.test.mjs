@@ -3,7 +3,8 @@ import assert from 'node:assert/strict';
 import { createRequire } from 'node:module';
 const require = createRequire(import.meta.url);
 require('tsx/cjs');
-const { boundedChatContext, chatDisplayText, chatLanguageStorageKey, chatSourceFingerprint, detectChatSourceLanguage, localizeCanonicalChatTerms, protectChatTranslation, resolveChatLanguage, validateChatTranslation } = require('../src/lib/chat-language.ts');
+const { localizeCanonicalChatTerms } = require('../src/lib/localized-chat-terms.ts');
+const { boundedChatContext, chatDisplayText, chatLanguageStorageKey, chatSourceFingerprint, detectChatSourceLanguage, protectChatTranslation, resolveChatLanguage, validateChatTranslation } = require('../src/lib/chat-language.ts');
 
 test('chat and application language preferences remain independent and UID scoped', () => {
   assert.equal(resolveChatLanguage('te', 'hi', 'en'), 'te');

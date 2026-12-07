@@ -122,7 +122,9 @@ test('official selling options are crop/location specific and e-NAM appears once
   assert.equal(officialMarketChannels[0].id, 'enam');
   const paddy = buyerChannelsFor({ crop: 'Paddy', location: 'East Godavari, Andhra Pradesh' });
   assert.deepEqual(paddy.map(item => item.id), ['enam', 'ap-paddy', 'fci']);
-  assert.deepEqual(buyerChannelsFor({ crop: 'Urad', location: 'Guntur, Andhra Pradesh' }).map(item => item.id), ['enam', 'nafed']);
+  assert.deepEqual(buyerChannelsFor({ crop: 'Urad', location: 'Guntur, Andhra Pradesh' }).map(item => item.id), ['enam', 'nafed', 'nccf']);
+  assert.deepEqual(buyerChannelsFor({ crop: 'Turmeric' }).map(item => item.id), ['enam']);
+  assert.deepEqual(buyerChannelsFor({ crop: 'Jute', location: 'West Bengal' }).map(item => item.id), ['enam', 'jci']);
   assert.deepEqual(buyerChannelsFor({ crop: 'Cotton', location: 'Telangana' }).map(item => item.id), ['enam', 'cci']);
   assert.deepEqual(buyerChannelsFor({ crop: 'Unsupported crop', location: '' }).map(item => item.id), ['enam']);
   for (const source of [...paddy, ...buyerChannelsFor({ crop: 'Cotton', location: '' })]) {

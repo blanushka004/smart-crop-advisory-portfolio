@@ -15,7 +15,7 @@ export async function getWeatherAction(formData: FormData) {
     const { getWeather } = await import('../../ai/flows/get-weather.ts');
     const result = await getWeather({ latitude, longitude, language: aiLanguageInstruction(language), farmerContext });
     if (process.env.NODE_ENV !== 'production') console.info(`[timing] weather.provider-and-advice ${Math.round(performance.now() - started)}ms`);
-    return { weather: localizeWeather(result, language) };
+    return { weather: localizeWeather(result, value => translate(language, value)) };
   } catch {
     return { error: translate(String(formData.get('language') || 'en'), 'Failed to sync with local weather station.') };
   }

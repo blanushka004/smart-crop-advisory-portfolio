@@ -4,7 +4,8 @@ import { requiredNumber, validateImageDataUri } from '@/lib/validation';
 import { areaToAcres, recommendCrops, referenceCropRecommendations } from '@/lib/farmer';
 import { translate } from '@/lib/translations';
 import { aiLanguageInstruction, getLanguage } from '@/lib/languages';
-import { localizeCanonicalChatTerms, protectChatTranslation, validateChatTranslation } from '@/lib/chat-language';
+import { localizeCanonicalChatTerms } from '@/lib/localized-chat-terms';
+import { protectChatTranslation, validateChatTranslation } from '@/lib/chat-language';
 import { createCropPlan } from '@/lib/crop-planning';
 import { farmerAiError } from '@/ai/model-adapter';
 

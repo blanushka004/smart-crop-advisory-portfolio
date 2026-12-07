@@ -349,7 +349,7 @@ export default function DashboardPage() {
           {agriFeatures.map((feature) => {
             const imageData = PlaceHolderImages.find(img => img.id === feature.imageId);
             return (
-              <Link key={feature.title} href={feature.href} className="group flex">
+              <Link key={feature.title} href={feature.href} prefetch={false} className="group flex">
                 <Card className="hover:shadow-xl transition-all duration-200 overflow-hidden flex flex-col border-none shadow-md bg-card rounded-[2rem] w-full">
                   <div className="relative h-40 w-full overflow-hidden">
                     {imageData && (

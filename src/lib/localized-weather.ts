@@ -1,8 +1,6 @@
 import type { WeatherData } from '@/ai/types';
-import { translate } from '@/lib/translations';
 
-export function localizeWeather(weather: WeatherData, language: string): WeatherData {
-  const tr = (value: string) => translate(language, value);
+export function localizeWeather(weather: WeatherData, tr: (value: string) => string): WeatherData {
   return {
     ...weather,
     location: tr(weather.location),

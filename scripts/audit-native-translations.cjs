@@ -7,7 +7,7 @@ const ranges = {
   or: /[\u0b00-\u0b7f]/,
 };
 const technical = /^(?:ppm|kg\/ha|mm|km\/h|ROI|pH|INR|JPEG|PNG|WebP|AI|UV|RIFF|WAVE)$/i;
-const allowedLatin = /(?:\d+MB|Open-Meteo|Hybrid-X2|e-NAM|AGMARKNET|kg\/ha|km\/h|\b(?:APMC|FPO|API|INR|ROI|JPEG|PNG|WebP|MB|Firebase|Firestore|ppm|mm|UV|Qtl|AI|GPS|BCP|RIFF|WAVE|pH|SA|BI|FAQ|MSP|FCI)\b)/gi;
+const allowedLatin = /(?:\d+MB|Open-Meteo|Hybrid-X2|e-NAM|AGMARKNET|kg\/ha|km\/h|\b(?:APEDA|APMC|FPO|API|INR|ROI|JPEG|PNG|WebP|MB|Firebase|Firestore|ppm|mm|UV|Qtl|AI|GPS|BCP|RIFF|WAVE|pH|SA|BI|FAQ|MSP|FCI)\b)/gi;
 const report = {};
 for (const [code, script] of Object.entries(ranges)) {
   const dictionary = JSON.parse(fs.readFileSync(`src/lib/locales/${code}.json`, 'utf8'));

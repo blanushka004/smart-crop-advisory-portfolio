@@ -32,7 +32,7 @@ import {
   BarChart3
 } from 'lucide-react';
 import { useToast } from '@/hooks/use-toast';
-import { buyerChannelsFor } from '@/lib/market-sources';
+import { buyerChannelsFor, exportInformationSites, marketInformationSites } from '@/lib/market-sources';
 import { financialOutcome, formatInr, formatInrRange, formatInrRangePerUnit } from '@/lib/formatting';
 import { businessDraftStatus, createBusinessEstimateSnapshot, loadBusinessEstimateSnapshot, saveBusinessEstimateSnapshot } from '@/lib/business-estimate-state';
 import { resolveCropIdentity, searchableCrops } from '@/lib/crops';
@@ -256,7 +256,9 @@ export default function BusinessPage() {
   ] : [];
   const yieldLabel=hasCompleteFinancials ? insights.totalYieldMin.toLocaleString(languageConfig.locale,{maximumFractionDigits:2})+(insights.totalYieldMax!==insights.totalYieldMin?' – '+insights.totalYieldMax.toLocaleString(languageConfig.locale,{maximumFractionDigits:2}):'') : '';
   const roiLabel=Number.isFinite(insights?.roiMin) ? insights.roiMin.toLocaleString(languageConfig.locale)+(insights.roiMax!==insights.roiMin?' – '+insights.roiMax.toLocaleString(languageConfig.locale):'')+'%' : t('Not available');
-  const buyerChannels = buyerChannelsFor({ crop: formState.cropName, location: [formState.district, formState.state].filter(Boolean).join(', ') || formState.farmLocation || profile?.farmLocation || context || '' });
+  const marketLocation = [formState.district, formState.state].filter(Boolean).join(', ') || formState.farmLocation || profile?.farmLocation || context || '';
+  const marketCrop = cropIdentity?.clarificationOptions ? '' : cropIdentity?.canonicalName ?? formState.cropName.trim();
+  const buyerChannels = buyerChannelsFor({ crop: marketCrop, location: marketLocation });
   const outcome = hasCompleteFinancials ? financialOutcome(insights.profitMin, insights.profitMax, languageConfig.locale) : null;
   const outcomeLabel = outcome?.kind === 'loss' ? 'Expected loss / ROI' : outcome?.kind === 'mixed' ? 'Potential result' : outcome?.kind === 'neutral' ? 'Break-even' : 'Expected profit / ROI';
 
@@ -459,6 +461,11 @@ export default function BusinessPage() {
                 {insights?.profitMin == null && <p className="text-sm">{t(formState.cropName.trim() ? 'Add the missing planning assumptions below to complete this estimate.' : 'No crop selected yet')}</p>}
                 {cropIdentity && <HarvestSaleCalculator key={`${user.uid}:${cropIdentity.id}:${formState.landSize}:${formState.unit}:${formState.state}:${formState.district}:${formState.season}`} plan={insights} t={t} locale={languageConfig.locale} />}
                 <h3 className="font-bold">{t('Where can I sell?')}</h3>
+                <p className="text-sm" data-testid="market-search-location">{t('Crop')}: {localizedLabel(marketCrop, t) || t('No crop selected yet')} · {marketLocation || t('Location not provided')}</p>
+                <p className="text-sm text-muted-foreground">{t('Use your crop, state and district to check the official market listings before travelling.')}</p>
+                <ul className="flex flex-wrap gap-4">
+                  {marketInformationSites.map(site => <li key={site.url}><a className="text-sm text-primary underline" href={site.url} target="_blank" rel="noopener noreferrer">{site.name}</a></li>)}
+                </ul>
                 <div className="grid md:grid-cols-2 gap-4">
                   <div className="bg-card p-6 rounded-3xl border-none shadow-lg md:col-span-2"><p className="font-black text-lg mb-2">{t("Market data status")}</p><p className="text-muted-foreground">{t(insights?.marketMessage ?? 'Live market prices are not loaded. Use the official links below to check current mandi prices.')}</p>{insights?.referencePriceMin != null && <p className="text-sm mt-3">{t(sellingPriceLabel)}: {formatInrRangePerUnit(insights.referencePriceMin, insights.referencePriceMax, t('per quintal'), languageConfig.locale)}. {t('Break-even price')}: {formatInrRangePerUnit(insights.breakEvenPriceMin, insights.breakEvenPriceMax, t('per quintal'), languageConfig.locale)}.</p>}<details className="text-xs text-muted-foreground mt-3"><summary className="cursor-pointer font-bold">{t('Assumptions & limitations')}</summary><p className="mt-2">{insights?.regionalReference ? <>{t('Official cultivation-cost reference')}: {t(insights.regionalReference.reference.state)}, {insights.regionalReference.reference.dataYear}. {t('Historical survey costs; not adjusted to current prices.')} {t('Selling price is a farmer assumption, not a guaranteed harvest price.')}</> : insights?.historicalCostReference ? t('Historical model; not current local yield or market prices.') : insights?.basis !== 'project-reference' ? t('Farmer-provided assumptions. Saving is a separate step; the active crop is unchanged.') : <>{t('Project estimate')}: {t('Smart Crop project planning assumptions')}. {t('Geography')}: {t('India-wide illustrative range')}. {t('Reference year')}: {t('Undocumented')}.</>} {t('Verify the estimate with current official mandi data before investing.')}</p></details></div>
                   {buyerChannels.map(option => <details key={option.id} className="bg-card p-5 rounded-2xl shadow-md md:col-span-2">
@@ -467,7 +474,6 @@ export default function BusinessPage() {
                       <div><dt className="font-bold">{t('Accepts')}</dt><dd>{localizedLabel(option.accepts, t)}</dd></div>
                       <div><dt className="font-bold">{t('Channel')}</dt><dd>{t(option.channel)}</dd></div>
                       <div><dt className="font-bold">{t('Pricing')}</dt><dd>{t(option.pricing)}</dd></div>
-                      <div><dt className="font-bold">{t('Coverage')}</dt><dd>{option.coverage}</dd></div>
                       <div className="sm:col-span-2"><dt className="font-bold">{t('Why consider')}</dt><dd>{t(option.whyConsider)}</dd></div>
                       <div className="sm:col-span-2"><dt className="font-bold">{t('Eligibility')}</dt><dd>{t(option.eligibility)}</dd></div>
                     </dl>
@@ -475,6 +481,13 @@ export default function BusinessPage() {
                     {option.supportingLinks && <div className="flex flex-wrap gap-3 mt-4">{option.supportingLinks.map(link => <a key={link.url} href={link.url} target="_blank" rel="noopener noreferrer" className="text-sm underline">{t(link.label)}</a>)}</div>}
                     <Button asChild className="mt-5"><a href={option.officialUrl} target="_blank" rel="noopener noreferrer">{t('Open official site')}<ExternalLink className="ml-2 h-4 w-4"/></a></Button>
                   </details>)}
+                </div>
+                <div className="rounded-2xl border p-4 space-y-3">
+                  <h3 className="font-bold">{t('Export options')}</h3>
+                  <p className="text-sm text-muted-foreground">{t('Check the crop and state in APEDA. Confirm current export rules and get a written quote before comparing profit.')}</p>
+                  <ul className="flex flex-wrap gap-4">
+                    {exportInformationSites.map(site => <li key={site.url}><a className="text-sm text-primary underline" href={site.url} target="_blank" rel="noopener noreferrer">{site.name}</a></li>)}
+                  </ul>
                 </div>
               </section>
         </div>

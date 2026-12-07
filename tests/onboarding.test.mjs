@@ -21,7 +21,7 @@ function harness(profile=null) {
  '@/firebase':{useUser:()=>({user:state.user,isUserLoading:false}),useFirestore:()=>db,useAuth:()=>auth,useDoc:()=>({data:state.profile,isLoading:false}),useMemoFirebase:react.useMemo},
  'firebase/firestore':{doc:(_, ...p)=>p.join('/'),setDoc:persist},
  '@/firebase/non-blocking-updates':{setDocumentNonBlocking:persist},
- '@/lib/languages':languages,'@/lib/translations':{translate:(_,key)=>key},'@/hooks/use-toast':{useToast:()=>({toast})},
+ '@/lib/languages':languages,'@/lib/browser-translations':{useBrowserTranslation:()=>key=>key},'@/hooks/use-toast':{useToast:()=>({toast})},
  };
  const code=ts.transpileModule(fs.readFileSync('src/components/features/permissions-manager.tsx','utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS,jsx:ts.JsxEmit.ReactJSX,target:ts.ScriptTarget.ES2020}}).outputText;
  const out={};new Function('require','exports','navigator','localStorage','document','fetch','window',code)(name=>mocks[name]??new Proxy({},{get:(_,k)=>k}),out,{geolocation:{getCurrentPosition:(ok,fail)=>geo.push({ok,fail})},mediaDevices:{getUserMedia:async constraints=>{media.push(constraints);return{getTracks:()=>[{stop(){}}]};}}},{getItem:k=>storage.get(k),setItem:(k,v)=>storage.set(k,v)},{documentElement:{}},async()=>({ok:true,json:async()=>({address:{state:'Telangana'}})}),{location:{reload(){},assign:path=>navigation.push(path)}});

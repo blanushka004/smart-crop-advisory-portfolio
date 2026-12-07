@@ -77,7 +77,7 @@ export function MainSidebar() {
             {agriItems.map((item) => (
               <SidebarMenuItem key={item.href}>
                 <SidebarMenuButton asChild isActive={pathname === item.href} tooltip={item.label} size="lg" className="rounded-xl h-12">
-                  <Link href={item.href}>
+                  <Link href={item.href} prefetch={false}>
                     <item.icon className="h-5 w-5" />
                     <span className="font-bold">{item.label}</span>
                   </Link>
@@ -93,7 +93,7 @@ export function MainSidebar() {
             {businessItems.map((item) => (
               <SidebarMenuItem key={item.href}>
                 <SidebarMenuButton asChild isActive={pathname === item.href} tooltip={item.label} size="lg" className="rounded-xl h-12">
-                  <Link href={item.href}>
+                  <Link href={item.href} prefetch={false}>
                     <item.icon className="h-5 w-5" />
                     <span className="font-bold">{item.label}</span>
                   </Link>

@@ -10,6 +10,9 @@ import { useFarmer } from '@/hooks/use-farmer';
 import { useState, useRef, useEffect, useTransition, useCallback, useMemo } from 'react';
 import { getAdvisory, translateChatMessagesAction } from '@/app/actions';
 import { useLocationContext } from '@/components/features/permissions-manager';
+import Link from 'next/link';
+import { Input } from '@/components/ui/input';
+import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle, DialogTrigger } from '@/components/ui/dialog';
 import { Avatar, AvatarFallback } from '@/components/ui/avatar';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
@@ -30,10 +33,10 @@ import { buildFarmerContext } from '@/lib/farmer';
 import { localizedLabel } from '@/lib/localized-label';
 import { useFirestore, useUser, useMemoFirebase, useCollection } from '@/firebase';
 import { collection, doc, setDoc } from 'firebase/firestore';
-import { clearChatHistory, saveChatMessage, saveChatTranslation, selectOwnedChatHistory, type StoredChatMessage } from '@/firebase/chat-history';
+import { clearChatHistory, searchFarmerQuestions, saveChatMessage, saveChatTranslation, selectOwnedChatHistory, type StoredChatMessage } from '@/firebase/chat-history';
 import { getWeatherAction } from '@/app/weather/actions';
 import { boundedChatContext, chatDisplayText, chatLanguageStorageKey, chatOriginalText, chatSourceFingerprint, detectChatSourceLanguage, resolveChatLanguage } from '@/lib/chat-language';
-import { translate } from '@/lib/translations';
+import { useBrowserTranslation } from '@/lib/browser-translations';
 import type { LanguageCode } from '@/lib/languages';
 import { formatInrRange } from '@/lib/formatting';
 
@@ -66,6 +69,7 @@ function withClientDeadline<T>(work: Promise<T>, fallback: T, timeoutMs = 45_000
 export function ChatInterface() {
   const [messageState, setMessageState] = useState<{ scope: string; items: Message[] }>({ scope: '', items: [] });
   const [query, setQuery] = useState('');
+  const [historySearch, setHistorySearch] = useState('');
   const [isClearing, setIsClearing] = useState(false);
   const [, startTransition] = useTransition();
   const [isRecording, setIsRecording] = useState(false);
@@ -82,10 +86,14 @@ export function ChatInterface() {
   const [chatLanguage, setChatLanguageState] = useState<LanguageCode>('en');
   const chatLanguageOwner = useRef<string | null>(null);
   const languageConfig = getLanguage(chatLanguage);
-  const t = useCallback((key: string) => translate(chatLanguage, key), [chatLanguage]);
+  const t = useBrowserTranslation(chatLanguage);
   const ownedFarmerProfile = user && farmerProfile?.id === user.uid ? farmerProfile : null;
   const chatRef = useMemoFirebase(() => (user && firestore ? collection(firestore, 'farmers', user.uid, 'chat_messages') : null), [user, firestore]);
   const { data: savedMessages } = useCollection<any>(chatRef);
+  const historyMatches = useMemo(
+    () => user ? searchFarmerQuestions(user.uid, savedMessages ?? [], historySearch) : [],
+    [user, savedMessages, historySearch],
+  );
   const ownerScope = user ? `${user.uid}:${session?.id ?? 'general'}` : '';
   const messages = useMemo(
     () => (messageState.scope === ownerScope ? messageState.items : []),
@@ -130,7 +138,7 @@ export function ChatInterface() {
     stopAdviceAudio();
     recognitionRef.current?.abort?.();
     setMessageState({ scope: ownerScope, items: [] });
-    setQuery(''); setWeatherAlerts([]); setTranslationStatus({}); loadedScope.current = null; busy.current = false; clearingScope.current = null; setIsClearing(false); chatLanguageOwner.current = null;
+    setQuery(''); setHistorySearch(''); setWeatherAlerts([]); setTranslationStatus({}); loadedScope.current = null; busy.current = false; clearingScope.current = null; setIsClearing(false); chatLanguageOwner.current = null;
   }, [ownerScope]);
 
   useEffect(() => {
@@ -401,6 +409,47 @@ export function ChatInterface() {
 
   return (
     <div className="flex flex-col h-full p-4 md:p-6 space-y-4 bg-background/50" data-testid="farmer-assistant" data-chat-language={chatLanguage}>
+      {ownedFarmerProfile && !farmerLoading && (
+        <div className="flex flex-wrap items-center gap-x-4 gap-y-2 rounded-xl border p-3 text-sm">
+          <div className="flex min-w-0 flex-1 flex-wrap gap-x-3 gap-y-1">
+            {ownedFarmerProfile.nameConfirmedBy === user?.uid && ownedFarmerProfile.name && (
+              <span className="break-all">{ownedFarmerProfile.name}</span>
+            )}
+            {session ? (
+              <span className="font-medium">{t('Crop you are growing')}: {localizedLabel(session.crop, t)} · {session.farmArea} {t(session.farmAreaUnit)}</span>
+            ) : (
+              <Link className="underline" href="/business">{t('Choose a crop in Farm Business')}</Link>
+            )}
+            {ownedFarmerProfile.planningDraft && (
+              <span className="text-muted-foreground">{t('Planning draft')}: {localizedLabel(ownedFarmerProfile.planningDraft.crop, t)}</span>
+            )}
+          </div>
+          <Dialog key={user?.uid} onOpenChange={open => { if (!open) setHistorySearch(''); }}>
+            <DialogTrigger asChild>
+              <Button type="button" size="sm" variant="outline">{t('Past questions')}</Button>
+            </DialogTrigger>
+            <DialogContent>
+              <DialogHeader>
+                <DialogTitle>{t('Past questions')}</DialogTitle>
+                <DialogDescription>{t('Search the questions saved to your farmer profile across crop seasons.')}</DialogDescription>
+              </DialogHeader>
+              <Input aria-label={t('Search past questions')} placeholder={t('Search past questions')} value={historySearch} onChange={event => setHistorySearch(event.target.value)} />
+              <div className="max-h-[50vh] overflow-y-auto" aria-live="polite">
+                {historyMatches.length ? (
+                  <ul className="divide-y">
+                    {historyMatches.map(question => (
+                      <li key={question.id ?? question.clientId} className="break-words py-2 text-sm">
+                        <time className="block text-xs text-muted-foreground" dateTime={question.createdAt}>{question.createdAt?.slice(0, 10)}</time>
+                        {question.content}
+                      </li>
+                    ))}
+                  </ul>
+                ) : <p className="text-sm text-muted-foreground">{t('No matching questions')}</p>}
+              </div>
+            </DialogContent>
+          </Dialog>
+        </div>
+      )}
       <div className="flex items-center justify-between gap-3">
         <p className="text-xs text-muted-foreground">{t('Chat language changes only this conversation. Earlier messages are translated without changing their originals.')}</p>
         {messages.length > 0 && <Button type="button" variant="ghost" size="sm" onClick={clearConversation} disabled={isClearing} aria-label={t('Clear conversation')}><X className="h-4 w-4 mr-2" />{t('Clear conversation')}</Button>}

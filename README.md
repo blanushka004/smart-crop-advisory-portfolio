@@ -2,34 +2,35 @@
 
 Smart Crop Advisory is a multilingual farming application for planning crop seasons, understanding cultivation costs, and checking the potential return from a harvest. It combines regional budget references, farmer-entered assumptions, weather, and AI-assisted guidance.
 
-**[Open the live demo](https://smart-crop-advisory-oregon.onrender.com/)** · [Data and model provenance](docs/DATA_AND_MODEL.md)
+**[Open the live demo](https://smart-crop-advisory-portfolio.vercel.app/)** · [Data and model provenance](docs/DATA_AND_MODEL.md)
 
 ## What the app does
 
 | Module | What reviewers can try |
 | --- | --- |
 | Farm Business | Enter a crop, location and land area. Compare regional cultivation budgets, inspect the cost source, or enter your own figures. |
-| Market Intelligence | Enter the harvest quantity, a buyer’s price and selling costs. See investment, revenue, profit, loss or break-even, and open official selling channels. |
+| Market Intelligence | Compare two offers using actual investment, harvest quantity, buyer prices, and selling costs. Find break-even prices and explore official domestic and export routes. |
 | AI Farming Companion | Ask a crop or farming question and use voice playback where supported. |
 | Crop Diagnosis | Upload a leaf image for classification across the supported crops and conditions. |
 | Soil and Weather | Check soil-test guidance, local forecasts and crop precautions. |
 | Saved Crop Seasons | Save and reopen plans using Firebase Authentication and owner-scoped Firestore rules. |
 
-**Try it:** In [Farm Business](https://smart-crop-advisory-oregon.onrender.com/business), enter **Strawberry** and **1 acre**, then select **Compare crop budgets**. The comparison shows historical cultivation and setup costs side by side. For sale estimates, add your expected yield and buyer’s price in [Market Intelligence](https://smart-crop-advisory-oregon.onrender.com/business#market-intelligence).
+**Try it:** In [Farm Business](https://smart-crop-advisory-portfolio.vercel.app/business), enter **Strawberry** and **1 acre**, then select **Compare crop budgets**. The comparison shows historical cultivation and setup costs side by side. For sale estimates, add your expected yield and buyer’s price in [Market Intelligence](https://smart-crop-advisory-portfolio.vercel.app/business#market-intelligence).
 
 ## Architecture
 
 ```mermaid
 flowchart LR
-    Browser[Farmer browser] --> Next[Next.js, React and Tailwind]
+    Browser[Farmer browser] --> Next[Next.js on Vercel Hobby]
     Browser --> Firebase[Firebase Auth and Firestore]
     Next --> Planning[Regional budget and harvest calculators]
     Next --> Gemini[Gemini advice and speech]
     Next --> Weather[Open-Meteo and Nominatim]
-    Next --> Model[Python and PyTorch leaf classifier]
+    Browser --> Diagnosis[Crop Diagnosis on Render]
+    Diagnosis --> Model[Python and PyTorch leaf classifier]
 ```
 
-The browser handles forms and budget calculations. Next.js server actions handle provider calls and classifier requests. Firebase stores crop seasons and farmer records under the signed-in farmer’s ID.
+The browser handles forms and budget calculations. Next.js server actions on Vercel handle provider calls. Crop Diagnosis opens the separate Docker app on Render, which runs the Python classifier. Firebase stores crop seasons and farmer records under the signed-in farmer’s ID.
 
 ## Run locally
 
@@ -56,3 +57,17 @@ Open [localhost:9002](http://localhost:9002). On Windows, use `py -3.12` to crea
 ## Project boundaries
 
 The budget and sales tools estimate outcomes from historical data and farmer inputs. Sale completion and current prices come from the linked market channels. Classifier smoke tests cover selected examples, and field-photo accuracy still needs validation. The dependency audit has open JavaScript advisories, and the app is a portfolio demo that requires further hardening for production use.
+
+### Farmer profiles and chat memory
+
+A new browser profile starts with an optional name prompt. Two farmers can use the same name because Firebase assigns each browser session its own account identifier. Returning on the same browser keeps the saved profile. Clearing browser data or opening a different browser starts a new anonymous account.
+
+Save and select a crop season in Farm Business to give the adviser your current crop, area, and any saved variety and sowing date. The adviser also receives recent messages from that crop season. In chat, use **Past questions** to find your saved questions across seasons.
+
+Authorized project maintainers can inspect the profile document at `farmers/{uid}` in the Firebase console. The document has the display name and active crop pointer. Its `crop_sessions` and `chat_messages` subcollections hold saved seasons and conversations. Treat these records as private. A display name can match several profiles, so use the document UID to identify the correct records.
+
+### Deploy the frontend on Vercel Hobby
+
+Deploy this repository as a Next.js project with the default build command and Node.js 24. Set the four Firebase web app variables from `.env.example` on Vercel. Set the Gemini key in the project's server environment to enable AI features. Keep production secrets out of the repository.
+
+Set `SMART_CROP_DIAGNOSIS_URL` to the HTTPS `/pest-diagnosis` page on the Docker deployment. Vercel serves the dashboard, Farm Business, and the other web pages. Opening Crop Diagnosis takes the visitor to the Docker deployment with the Python worker. Browser-based anonymous accounts are tied to each domain, so the diagnosis site can prompt for separate onboarding. Leave this variable empty on the Docker deployment to run diagnosis locally.

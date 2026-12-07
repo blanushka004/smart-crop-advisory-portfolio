@@ -78,3 +78,17 @@ test('local Firestore chat rules require path ownership and matching owner field
   assert.match(block, /request\.resource\.data\.farmerId == farmerId/);
   assert.doesNotMatch(block, /if true/);
 });
+
+test('past questions search stays with one farmer across seasons', () => {
+  const { searchFarmerQuestions } = loadHistory();
+  const documents = [
+    { ...message('Strawberry costs', 1, 'spring'), farmerId: 'uid-a' },
+    { ...message('Strawberry irrigation', 2, 'summer'), farmerId: 'uid-a' },
+    { ...message('Strawberry yield', 3, 'spring'), farmerId: 'uid-b' },
+    { ...message('Strawberry answer', 4, 'spring'), role: 'assistant', farmerId: 'uid-a' },
+  ];
+  assert.deepEqual(
+    searchFarmerQuestions('uid-a', documents, ' STRAWBERRY ').map(item => item.content),
+    ['Strawberry irrigation', 'Strawberry costs'],
+  );
+});

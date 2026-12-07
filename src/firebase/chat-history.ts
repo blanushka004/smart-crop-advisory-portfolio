@@ -44,6 +44,19 @@ export function selectOwnedChatHistory(
     .slice(-maximum);
 }
 
+export function searchFarmerQuestions(farmerId: string, documents: StoredChatMessage[], query: string) {
+  const search = query.trim().normalize('NFC').toLowerCase();
+  return documents
+    .filter(message =>
+      message.farmerId === farmerId
+      && message.role === 'user'
+      && typeof message.content === 'string'
+      && message.content.normalize('NFC').toLowerCase().includes(search),
+    )
+    .sort((a, b) => String(b.createdAt ?? '').localeCompare(String(a.createdAt ?? '')))
+    .slice(0, 50);
+}
+
 export async function saveChatMessage(
   db: Firestore,
   farmerId: string,

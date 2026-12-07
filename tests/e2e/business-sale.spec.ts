@@ -72,3 +72,34 @@ test('Strawberry shows cultivation and new-project reference costs in the select
   await expect(selected).toContainText('₹1,20,000');
   await expect(selected.getByTestId('historical-investment')).toHaveCount(0);
 });
+
+test('compare two offers for a Strawberry harvest using the actual investment', async ({ page }) => {
+  await page.goto('/business');
+  await waitForFarmerApp(page);
+  await page.getByLabel('What are you growing?', { exact: true }).fill('Strawberry');
+  await page.locator('#budget-state').selectOption('Maharashtra');
+  await page.locator('#budget-district').fill('Satara');
+
+  const market = page.locator('#market-intelligence');
+  await expect(market.getByTestId('market-search-location')).toContainText('Satara, Maharashtra');
+  await expect(market.getByRole('link', { name: 'APEDA Farmer Connect · Exporter Directory' })).toHaveAttribute('href', /farmerconnect\.apeda\.gov\.in/);
+  await market.getByText('Estimate a harvest sale', { exact: true }).click();
+  const sale = market.getByTestId('harvest-sale');
+  await sale.getByLabel('Actual amount invested').fill('15000');
+  await sale.getByLabel('Quantity to sell', { exact: false }).fill('20');
+  await sale.getByLabel('Expected selling price', { exact: false }).fill('1000');
+  await sale.getByLabel('Additional selling costs', { exact: false }).fill('1000');
+  await expect(sale.getByTestId('sale-outcome').first()).toContainText('Profit · ₹4,000');
+
+  await sale.getByText('Compare a second offer', { exact: true }).click();
+  await sale.getByLabel('Second offer price').fill('1200');
+  await sale.getByLabel('Second offer selling costs').fill('9500');
+  await expect(sale.getByTestId('sale-outcome').last()).toContainText('Loss · ₹500');
+  await expect(sale.getByRole('status')).toContainText('The first offer leaves you more · ₹4,500');
+
+  await sale.getByLabel('Second offer price').fill('1225');
+  await expect(sale.getByTestId('sale-outcome').last()).toContainText('Break-even · ₹0');
+  await sale.getByLabel('Expected selling price', { exact: false }).fill('500');
+  await sale.getByLabel('Second offer price').fill('1000');
+  await expect(sale.getByRole('status')).toHaveText('Both offers are below break-even.');
+});
