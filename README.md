@@ -6,11 +6,11 @@ Smart Crop Advisory is a multilingual farming application for planning crop seas
 
 ## Video demo
 
-**[Watch the Smart Crop Advisory walkthrough (2:25)](https://raw.githubusercontent.com/blanushka004/smart-crop-advisory-portfolio/main/docs/demo/walkthrough.mp4)** · [Download MP4](https://github.com/blanushka004/smart-crop-advisory-portfolio/raw/refs/heads/main/docs/demo/walkthrough.mp4)
+**[Watch the Smart Crop Advisory walkthrough (2:25)](https://cdn.jsdelivr.net/gh/blanushka004/smart-crop-advisory-portfolio@27f8ff65635180da53d6fb20f6ae868ca76ba4bb/docs/demo/walkthrough.mp4)** · [Download MP4](https://github.com/blanushka004/smart-crop-advisory-portfolio/raw/refs/heads/main/docs/demo/walkthrough.mp4)
 
 Check the local forecast, ask about paddy, analyze a leaf photo and compare harvest offers.
 
-<a href="https://raw.githubusercontent.com/blanushka004/smart-crop-advisory-portfolio/main/docs/demo/walkthrough.mp4"><img src="docs/demo/preview.jpg" alt="Play the Smart Crop Advisory demo (2:25)" width="540"></a>
+<a href="https://cdn.jsdelivr.net/gh/blanushka004/smart-crop-advisory-portfolio@27f8ff65635180da53d6fb20f6ae868ca76ba4bb/docs/demo/walkthrough.mp4"><img src="docs/demo/preview.jpg" alt="Play the Smart Crop Advisory demo (2:25)" width="540"></a>
 
 ## Project metrics
 
