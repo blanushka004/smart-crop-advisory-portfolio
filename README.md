@@ -31,16 +31,19 @@ The smoke tests check that the model runs on known examples. Accuracy on field p
 
 ```mermaid
 flowchart LR
-    Browser[Farmer browser] --> Next[Next.js on Vercel Hobby]
-    Browser --> Firebase[Firebase Auth and Firestore]
-    Next --> Planning[Regional budget and harvest calculators]
-    Next --> Gemini[Gemini advice and speech]
-    Next --> Weather[Open-Meteo and Nominatim]
-    Browser --> Diagnosis[Crop Diagnosis on Render]
-    Diagnosis --> Model[Python and PyTorch leaf classifier]
+    Web["Farmer's browser"] --> Budget["Local budget and harvest calculations"]
+    Web --> Auth["Firebase Authentication"]
+    Web <-->|Profiles, seasons and chat| Store[("Cloud Firestore")]
+    Web --> Next["Next.js server actions on Vercel"]
+    Next --> AI["Gemini advice and speech"]
+    Next --> Weather["Open-Meteo and Nominatim"]
+    Web -->|Open Crop Diagnosis| Render["Next.js in Docker on Render"]
+    Render --> Leaf["Python worker and PyTorch classifier"]
 ```
 
-The browser handles forms and budget calculations. Next.js server actions on Vercel handle provider calls. Crop Diagnosis opens the separate Docker app on Render, which runs the Python classifier. Firebase stores crop seasons and farmer records under the signed-in farmer’s ID.
+The [budget calculator](src/lib/budget-reference-engine.ts) runs in the browser. [Server actions](src/app/actions.ts) handle provider calls. Firebase associates saved seasons and conversations with the farmer’s account.
+
+In the hosted demo, Crop Diagnosis opens a separate site on Render. Its [Python worker](ml/worker.py) classifies the uploaded leaf image. Because each domain has its own anonymous session, the diagnosis site may ask the farmer to complete setup again.
 
 ## Run locally
 
