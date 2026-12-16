@@ -4,6 +4,16 @@ Smart Crop Advisory is a multilingual farming application for planning crop seas
 
 **[Open the live demo](https://smart-crop-advisory-portfolio.vercel.app/)** · [Data and model provenance](docs/DATA_AND_MODEL.md)
 
+## Project metrics
+
+| Feature | Coverage |
+| --- | --- |
+| [Language support](src/lib/languages.ts) | 11 languages |
+| [Leaf classifier](ml/classes.json) | 38 crop and condition labels across 14 crops |
+| [Classifier smoke tests](docs/DATA_AND_MODEL.md) | 3 labeled PlantVillage images |
+
+The smoke tests check that the model runs on known examples. Accuracy on field photos remains unmeasured.
+
 ## What the app does
 
 | Module | What reviewers can try |
