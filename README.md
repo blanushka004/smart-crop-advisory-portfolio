@@ -4,6 +4,17 @@ Smart Crop Advisory is a multilingual farming application for planning crop seas
 
 **[Open the live demo](https://smart-crop-advisory-portfolio.vercel.app/)** · [Data and model provenance](docs/DATA_AND_MODEL.md)
 
+## Engineering Highlights
+
+- **Multilingual accessibility:** Support for 11 languages with AI-assisted farming guidance and voice playback.
+- **Generative AI integration:** Gemini-powered agricultural assistance with crop-specific context and conversation history.
+- **Computer vision:** Python and PyTorch-based leaf classification covering 38 crop and condition labels across 14 crops.
+- **Financial intelligence:** Regional cultivation budget comparisons, profitability estimation, break-even analysis, and harvest offer evaluation.
+- **Context-aware advisory:** Integration of local weather, soil guidance, location, and saved crop seasons.
+- **Privacy and authentication:** Anonymous Firebase Authentication with UID-scoped profiles, crop seasons, and conversation storage.
+- **Hybrid deployment architecture:** Next.js frontend on Vercel with a dedicated Docker-based Python inference environment on Render.
+- **Quality assurance:** Automated testing, translation validation, type checking, and Playwright browser testing.
+
 ## Video demo
 
 **[Watch the Smart Crop Advisory walkthrough (2:25)](https://cdn.jsdelivr.net/gh/blanushka004/smart-crop-advisory-portfolio@27f8ff65635180da53d6fb20f6ae868ca76ba4bb/docs/demo/walkthrough.mp4)** · [Download MP4](https://github.com/blanushka004/smart-crop-advisory-portfolio/raw/refs/heads/main/docs/demo/walkthrough.mp4)
